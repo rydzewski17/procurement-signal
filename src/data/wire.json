@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T18:12:16.847Z",
+ "updated": "2026-11-29T18:39:55.972Z",
  "items": [
   {
    "title": "Request for Comments Concerning Proposed Modification of Section 301 Action on Brazil's Acts, Policies, and Practices Related to Digital Trade and Electronic Payment Services; Unfair, Preferential Tariffs; Anti-Corruption Enforcement; Intellectual Property Protection; Ethanol Market Access; and Illegal Deforestation",
@@ -52,6 +52,19 @@
     "deals"
    ],
    "official": true
+  },
+  {
+   "title": "Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground",
+   "url": "https://www.freightwaves.com/news/borderlands-mexico-tariffs-squeeze-north-american-automakers-as-chinese-rivals-gain-ground",
+   "source": "FreightWaves",
+   "date": "2026-11-29T12:00:00.000Z",
+   "topic": "tariffs-trade",
+   "categories": [
+    "tariffs",
+    "freight",
+    "talent"
+   ],
+   "official": false
   },
   {
    "title": "Been a long time: Expeditors meets analysts, discloses revenue shares",
@@ -744,20 +757,6 @@
     "freight",
     "ai",
     "manufacturing"
-   ],
-   "official": false
-  },
-  {
-   "title": "Fresh food is growing and rearranging itself. Blue Book is betting 125 years of payment history is what holds it together",
-   "url": "https://www.freightwaves.com/news/blue-book-guinane-fresh-food-trading-partner-data",
-   "source": "FreightWaves",
-   "date": "2026-11-23T13:00:00.000Z",
-   "topic": "tariffs-trade",
-   "categories": [
-    "tariffs",
-    "freight",
-    "food-ag",
-    "healthcare"
    ],
    "official": false
   }
