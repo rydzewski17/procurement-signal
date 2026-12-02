@@ -1,6 +1,322 @@
 {
- "updated": "2026-11-30T23:21:37.229Z",
+ "updated": "2026-12-02T07:54:23.978Z",
  "items": [
+  {
+   "title": "How Warren Buffett’s $26 billion bet reshaped BNSF as the largest Class I railroad",
+   "url": "https://www.freightwaves.com/news/how-warren-buffetts-26-billion-bet-reshaped-bnsf-as-the-largest-class-i-railroad",
+   "source": "FreightWaves",
+   "date": "2026-12-02T04:56:37.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "freight"
+   ],
+   "official": false
+  },
+  {
+   "title": "Bonds to buy RXO ready to roll at C.H. Robinson; ratings agencies check in",
+   "url": "https://www.freightwaves.com/news/bonds-to-buy-rxo-ready-to-roll-at-c-h-robinson-ratings-agencies-check-in",
+   "source": "FreightWaves",
+   "date": "2026-12-01T21:45:46.000Z",
+   "topic": "proc-tech",
+   "categories": [
+    "freight",
+    "proc-tech",
+    "deals"
+   ],
+   "official": false
+  },
+  {
+   "title": "Augment raises $100 million to expand AI agents across freight and distribution",
+   "url": "https://www.freightwaves.com/news/augment-raises-100-million-to-expand-ai-agents-across-freight-and-distribution",
+   "source": "FreightWaves",
+   "date": "2026-12-01T21:11:12.000Z",
+   "topic": "ai-procurement",
+   "categories": [
+    "freight",
+    "proc-tech",
+    "ai",
+    "deals"
+   ],
+   "official": false
+  },
+  {
+   "title": "More than a third of Port of Long Beach import containers wait 9 days or more for rail",
+   "url": "https://www.freightwaves.com/news/more-than-a-third-of-port-of-long-beach-import-containers-wait-9-days-or-more-for-rail",
+   "source": "FreightWaves",
+   "date": "2026-12-01T20:38:55.000Z",
+   "topic": "tariffs-trade",
+   "categories": [
+    "freight"
+   ],
+   "official": false
+  },
+  {
+   "title": "FedEx orders 16 Boeing 777 freighter aircraft to replace MD-11s",
+   "url": "https://www.freightwaves.com/news/fedex-orders-16-large-777-freighter-aircraft-from-boeing",
+   "source": "FreightWaves",
+   "date": "2026-12-01T19:26:49.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "freight",
+    "deals"
+   ],
+   "official": false
+  },
+  {
+   "title": "Freight distress hits Texas as bankruptcies, layoffs mount",
+   "url": "https://www.freightwaves.com/news/freight-distress-hits-texas-as-bankruptcies-layoffs-mount",
+   "source": "FreightWaves",
+   "date": "2026-12-01T17:10:35.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "freight",
+    "supplier-risk",
+    "talent"
+   ],
+   "official": false
+  },
+  {
+   "title": "Walmart’s in-store Symbotic fulfillment system going live in 2027",
+   "url": "https://www.supplychaindive.com/news/walmarts-in-store-symbotic-fulfillment-system-going-live-in-2027/875874/",
+   "source": "Supply Chain Dive",
+   "date": "2026-12-01T16:26:44.000Z",
+   "topic": "ai-procurement",
+   "categories": [
+    "warehousing",
+    "talent"
+   ],
+   "official": false
+  },
+  {
+   "title": "U.S. manufacturing sees 11th month of expansion; 55.4 PMI beats consensus",
+   "url": "https://www.freightwaves.com/news/manufacturing-activity-logs-11th-month-of-expansion-55-4-beats-consensus",
+   "source": "FreightWaves",
+   "date": "2026-12-01T16:25:09.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "freight",
+    "manufacturing"
+   ],
+   "official": false
+  },
+  {
+   "title": "Nvidia partners with colleges, universities to develop training courses",
+   "url": "https://www.manufacturingdive.com/news/nvidia-data-center-course-work-training-supply-chain-jobs/875965/",
+   "source": "Manufacturing Dive",
+   "date": "2026-12-01T16:11:00.000Z",
+   "topic": "tariffs-trade",
+   "categories": [
+    "sourcing",
+    "semis"
+   ],
+   "official": false
+  },
+  {
+   "title": "Kodiak rolls out updated driverless safety report ahead of IKEA launch",
+   "url": "https://www.freightwaves.com/news/kodiak-safety-report-driverless-launch",
+   "source": "FreightWaves",
+   "date": "2026-12-01T15:42:01.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "freight",
+    "supplier-risk"
+   ],
+   "official": false
+  },
+  {
+   "title": "Williams-Sonoma reports port congestion in the US, higher transport costs",
+   "url": "https://www.supplychaindive.com/news/williams-sonoma-reports-port-congestion-in-the-us-higher-transport-costs/875629/",
+   "source": "Supply Chain Dive",
+   "date": "2026-12-01T15:41:59.000Z",
+   "topic": "commodities",
+   "categories": [
+    "freight",
+    "energy",
+    "supplier-risk"
+   ],
+   "official": false
+  },
+  {
+   "title": "Five cargo aircraft damaged in airport mishaps since September",
+   "url": "https://www.freightwaves.com/news/five-cargo-aircraft-damaged-in-airport-mishaps-since-september",
+   "source": "FreightWaves",
+   "date": "2026-12-01T15:39:42.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "freight"
+   ],
+   "official": false
+  },
+  {
+   "title": "Are manufacturers in sensitive industries prepared for AI risks?",
+   "url": "https://www.manufacturingdive.com/news/manufacturers-sensitive-industries-ai-risks-data/873283/",
+   "source": "Manufacturing Dive",
+   "date": "2026-12-01T15:32:00.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "supplier-risk",
+    "ai",
+    "manufacturing"
+   ],
+   "official": false
+  },
+  {
+   "title": "SONAR Pricing Power Index Falls to 66 as Thanksgiving Slows Freight",
+   "url": "https://www.freightwaves.com/news/sonar-pricing-power-index-falls-to-66-as-thanksgiving-slows-freight",
+   "source": "FreightWaves",
+   "date": "2026-12-01T15:23:57.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "freight",
+    "contracts"
+   ],
+   "official": false
+  },
+  {
+   "title": "Diesel’s slide at pump continues, with variances in price estimates",
+   "url": "https://www.freightwaves.com/news/diesels-slide-at-pump-continues-with-variances-in-price-estimates",
+   "source": "FreightWaves",
+   "date": "2026-12-01T15:14:41.000Z",
+   "topic": "commodities",
+   "categories": [
+    "freight",
+    "energy",
+    "contracts"
+   ],
+   "official": false
+  },
+  {
+   "title": "Urgent, Valuable and Unconventional Freight: Introducing OD Critical",
+   "url": "https://www.freightwaves.com/news/urgent-valuable-and-unconventional-freight-introducing-od-critical",
+   "source": "FreightWaves",
+   "date": "2026-12-01T15:12:02.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "freight"
+   ],
+   "official": false
+  },
+  {
+   "title": "Freight fraud thrives when employees rely on technology without understanding the risk",
+   "url": "https://www.freightwaves.com/news/freight-fraud-thrives-when-employees-rely-on-technology-without-understanding-the-risk",
+   "source": "FreightWaves",
+   "date": "2026-12-01T15:00:29.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "freight",
+    "supplier-risk",
+    "contracts"
+   ],
+   "official": false
+  },
+  {
+   "title": "Dole Packaged Foods to close plants to streamline supply chain",
+   "url": "https://www.supplychaindive.com/news/dole-packaged-foods-to-close-plants-to-streamline-supply-chain/875932/",
+   "source": "Supply Chain Dive",
+   "date": "2026-12-01T14:59:00.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "manufacturing",
+    "talent",
+    "food-ag"
+   ],
+   "official": false
+  },
+  {
+   "title": "ADM turns to biotechnology to navigate protein supply risks",
+   "url": "https://www.supplychaindive.com/news/adm-turns-to-biotechnology-to-navigate-protein-supply-risks/875883/",
+   "source": "Supply Chain Dive",
+   "date": "2026-12-01T14:54:00.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "supplier-risk"
+   ],
+   "official": false
+  },
+  {
+   "title": "European parcel delivery companies under pressure to consolidate",
+   "url": "https://www.freightwaves.com/news/european-parcel-delivery-companies-under-pressure-to-consolidate",
+   "source": "FreightWaves",
+   "date": "2026-12-01T14:08:22.000Z",
+   "topic": "proc-tech",
+   "categories": [
+    "freight",
+    "proc-tech",
+    "deals"
+   ],
+   "official": false
+  },
+  {
+   "title": "Coach what can be coached: What effective video coaching looks like",
+   "url": "https://www.freightwaves.com/news/coach-what-can-be-coached-what-effective-video-coaching-looks-like",
+   "source": "FreightWaves",
+   "date": "2026-12-01T14:00:00.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "freight"
+   ],
+   "official": false
+  },
+  {
+   "title": "PMI expands in November for 11th consecutive month",
+   "url": "https://www.manufacturingdive.com/news/pmi-expands-november-consecutive-month/875960/",
+   "source": "Manufacturing Dive",
+   "date": "2026-12-01T13:56:18.000Z",
+   "topic": "commodities",
+   "categories": [
+    "contracts",
+    "manufacturing"
+   ],
+   "official": false
+  },
+  {
+   "title": "Transportation capacity tightens, supply chain costs surge in November",
+   "url": "https://www.freightwaves.com/news/transportation-capacity-tightens-as-supply-chain-costs-surge-in-november",
+   "source": "FreightWaves",
+   "date": "2026-12-01T13:55:44.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "freight",
+    "contracts",
+    "manufacturing"
+   ],
+   "official": false
+  },
+  {
+   "title": "[Podcast] From Telemetry to Intelligence: The Data Layer for Industrial AI",
+   "url": "https://www.manufacturingdive.com/spons/podcast-from-telemetry-to-intelligence-the-data-layer-for-industrial-ai/833757/",
+   "source": "Manufacturing Dive",
+   "date": "2026-12-01T13:00:00.000Z",
+   "topic": "ai-procurement",
+   "categories": [
+    "ai",
+    "manufacturing"
+   ],
+   "official": false
+  },
+  {
+   "title": "Watco deploys first Intramotev autonomous railcars in Texas",
+   "url": "https://www.freightwaves.com/news/watco-deploys-first-intramotev-autonomous-railcars-in-texas",
+   "source": "FreightWaves",
+   "date": "2026-12-01T12:55:11.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "freight"
+   ],
+   "official": false
+  },
+  {
+   "title": "Tyson takes steps to boost beef supply as production reset shows promise",
+   "url": "https://www.supplychaindive.com/news/tyson-takes-steps-to-boost-beef-supply-as-production-reset-shows-promise/875902/",
+   "source": "Supply Chain Dive",
+   "date": "2026-12-01T12:06:00.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "manufacturing",
+    "food-ag"
+   ],
+   "official": false
+  },
   {
    "title": "Cutting the cardboard: VC-backed Paccurate seeks packaging efficiency",
    "url": "https://www.freightwaves.com/news/cutting-the-cardboard-vc-backed-paccurate-seeks-packaging-efficiency",
@@ -182,6 +498,19 @@
    "official": false
   },
   {
+   "title": "UNFI cuts distribution center energy use in decarbonization push",
+   "url": "https://www.supplychaindive.com/news/unfi-cuts-distribution-center-energy-use-in-decarbonization-push/875514/",
+   "source": "Supply Chain Dive",
+   "date": "2026-11-30T12:59:00.000Z",
+   "topic": "esg-regulation",
+   "categories": [
+    "warehousing",
+    "sustainability",
+    "food-ag"
+   ],
+   "official": false
+  },
+  {
    "title": "Zycus named a Leader and Customer Favourite in The Forrester Wave™ for Supplier Value Management Platforms",
    "url": "https://cpostrategy.media/blog/2026/11/30/zycus-named-a-leader-and-customer-favourite-in-the-forrester-wave-for-supplier-value-management-platforms/",
    "source": "CPO Strategy",
@@ -272,13 +601,13 @@
    "official": false
   },
   {
-   "title": "Leaders say AI is making room for a new kind of procurement team",
-   "url": "https://www.supplychaindive.com/spons/leaders-say-ai-is-making-room-for-a-new-kind-of-procurement-team/875581/",
+   "title": "How to choose a 3PL provider for warehousing",
+   "url": "https://www.supplychaindive.com/spons/how-to-choose-a-3pl-provider-for-warehousing/875429/",
    "source": "Supply Chain Dive",
    "date": "2026-11-30T10:00:00.000Z",
-   "topic": "ai-procurement",
+   "topic": "supplier-risk",
    "categories": [
-    "ai"
+    "industry"
    ],
    "official": false
   },
@@ -290,17 +619,6 @@
    "topic": "supplier-risk",
    "categories": [
     "supplier-risk"
-   ],
-   "official": false
-  },
-  {
-   "title": "How to choose a 3PL provider for warehousing",
-   "url": "https://www.supplychaindive.com/spons/how-to-choose-a-3pl-provider-for-warehousing/875429/",
-   "source": "Supply Chain Dive",
-   "date": "2026-11-30T10:00:00.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "industry"
    ],
    "official": false
   },
@@ -403,18 +721,6 @@
    "official": false
   },
   {
-   "title": "Molson Coors, Primo Brands use fuel hedging to tackle logistics costs",
-   "url": "https://www.supplychaindive.com/news/molson-coors-primo-brands-use-fuel-hedging-to-tackle-logistics-costs/875552/",
-   "source": "Supply Chain Dive",
-   "date": "2026-11-25T18:41:00.000Z",
-   "topic": "commodities",
-   "categories": [
-    "freight",
-    "energy"
-   ],
-   "official": false
-  },
-  {
    "title": "Qnity to pay $840M for adhesive maker’s electronics segment",
    "url": "https://www.manufacturingdive.com/news/qnity-meridian-adhesives-group-electronics-business-semiconductor/875685/",
    "source": "Manufacturing Dive",
@@ -424,328 +730,6 @@
     "ai",
     "semis",
     "deals"
-   ],
-   "official": false
-  },
-  {
-   "title": "Asia-US West Coast container spot rates fall below $8,000 as US avoids LA-Long Beach port strike",
-   "url": "https://www.freightwaves.com/news/asia-us-west-coast-container-spot-rates-fall-below-8000-as-us-avoids-la-long-beach-port-strike",
-   "source": "FreightWaves",
-   "date": "2026-11-25T17:18:32.000Z",
-   "topic": "tariffs-trade",
-   "categories": [
-    "freight",
-    "supplier-risk",
-    "manufacturing"
-   ],
-   "official": false
-  },
-  {
-   "title": "US readies tariffs over manufacturing capacity, production concerns",
-   "url": "https://www.manufacturingdive.com/news/us-readies-tariffs-manufacturing-capacity-production-concerns-china/875784/",
-   "source": "Manufacturing Dive",
-   "date": "2026-11-25T16:54:00.000Z",
-   "topic": "tariffs-trade",
-   "categories": [
-    "tariffs",
-    "manufacturing"
-   ],
-   "official": false
-  },
-  {
-   "title": "Shein feels impact of EU import fees as revenue slides 6%",
-   "url": "https://www.freightwaves.com/news/shein-feels-impact-of-eu-import-fees-as-revenue-slides-6",
-   "source": "FreightWaves",
-   "date": "2026-11-25T16:22:36.000Z",
-   "topic": "tariffs-trade",
-   "categories": [
-    "freight",
-    "deals"
-   ],
-   "official": false
-  },
-  {
-   "title": "PETA alleges animal abuse in PepsiCo’s supply chain",
-   "url": "https://www.supplychaindive.com/news/peta-alleges-animal-abuse-in-pepsicos-supply-chain/875654/",
-   "source": "Supply Chain Dive",
-   "date": "2026-11-25T16:17:00.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "supplier-risk",
-    "sourcing"
-   ],
-   "official": false
-  },
-  {
-   "title": "Freight Volatility Moved to the P&L. Is Your 2027 Budget Ready?",
-   "url": "https://www.freightwaves.com/news/freight-volatility-moved-to-the-pl-is-your2027-budget-ready",
-   "source": "FreightWaves",
-   "date": "2026-11-25T16:09:32.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "freight",
-    "spend"
-   ],
-   "official": false
-  },
-  {
-   "title": "TSMC proposes $22.6B advanced wafer facility in Texas",
-   "url": "https://www.manufacturingdive.com/news/tsmc-proposes-226b-advanced-wafer-fab-texas-AI-semiconductors/875671/",
-   "source": "Manufacturing Dive",
-   "date": "2026-11-25T15:48:41.000Z",
-   "topic": "ai-procurement",
-   "categories": [
-    "ai",
-    "semis",
-    "manufacturing",
-    "food-ag"
-   ],
-   "official": false
-  },
-  {
-   "title": "REAL CREDENTIALS, WRONG HANDS",
-   "url": "https://www.freightwaves.com/news/real-credentials-wrong-hands",
-   "source": "FreightWaves",
-   "date": "2026-11-25T14:43:59.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "freight"
-   ],
-   "official": false
-  },
-  {
-   "title": "Descartes says new platform can quote 90% of freight requests within 30 seconds",
-   "url": "https://www.freightwaves.com/news/descartes-says-new-platform-can-quote-90-of-freight-requests-within-30-seconds",
-   "source": "FreightWaves",
-   "date": "2026-11-25T14:26:51.000Z",
-   "topic": "proc-tech",
-   "categories": [
-    "freight",
-    "contracts",
-    "proc-tech"
-   ],
-   "official": false
-  },
-  {
-   "title": "S&P upgrades CPKC to A- on diversified growth, Mexico-US corridor",
-   "url": "https://www.freightwaves.com/news/sp-upgrades-cpkc-to-a-on-diversified-growth-mexico-us-corridor",
-   "source": "FreightWaves",
-   "date": "2026-11-25T14:01:48.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "freight",
-    "deals"
-   ],
-   "official": false
-  },
-  {
-   "title": "USPS to upgrade 16 sites just before peak season rush",
-   "url": "https://www.supplychaindive.com/news/usps-to-upgrade-16-sites-just-before-peak-season-rush/875592/",
-   "source": "Supply Chain Dive",
-   "date": "2026-11-25T13:57:27.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "public-sector"
-   ],
-   "official": false
-  },
-  {
-   "title": "Fewer crashes in 2026 won’t necessarily make December any safer",
-   "url": "https://www.freightwaves.com/news/fewer-crashes-in-2026-wont-necessarily-make-december-any-safer",
-   "source": "FreightWaves",
-   "date": "2026-11-25T13:38:23.000Z",
-   "topic": "public-sector",
-   "categories": [
-    "freight",
-    "supplier-risk",
-    "spend",
-    "public-sector"
-   ],
-   "official": false
-  },
-  {
-   "title": "THE RESILIENT CONSUMER: WHY REAL RETAIL SALES KEEP RISING IN 2026",
-   "url": "https://www.freightwaves.com/news/the-resilient-consumer-why-real-retail-sales-keep-rising-in-2026",
-   "source": "FreightWaves",
-   "date": "2026-11-25T13:36:00.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "freight",
-    "supplier-risk",
-    "food-ag"
-   ],
-   "official": false
-  },
-  {
-   "title": "Pre-holiday layoffs hit over 7,600 workers in trucking, logistics, manufacturing",
-   "url": "https://www.freightwaves.com/news/pre-holiday-layoffs-hit-over-7600-workers-in-trucking-logistics-manufacturing",
-   "source": "FreightWaves",
-   "date": "2026-11-25T13:00:00.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "freight",
-    "contracts",
-    "manufacturing",
-    "talent"
-   ],
-   "official": false
-  },
-  {
-   "title": "Request for Comments Regarding International Trade Commission's Economic Analysis",
-   "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23981/request-for-comments-regarding-international-trade-commissions-economic-analysis",
-   "source": "Federal Register · International Trade Commission",
-   "date": "2026-11-25T12:00:00.000Z",
-   "topic": "tariffs-trade",
-   "categories": [
-    "tariffs"
-   ],
-   "official": true
-  },
-  {
-   "title": "You can outsource the talent. You can’t outsource the risk",
-   "url": "https://cpostrategy.media/blog/2026/11/25/you-can-outsource-the-talent-you-cant-outsource-the-risk/",
-   "source": "CPO Strategy",
-   "date": "2026-11-25T09:30:00.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "supplier-risk",
-    "sourcing",
-    "compliance",
-    "talent"
-   ],
-   "official": false
-  },
-  {
-   "title": "Diesel price declines picking up pace",
-   "url": "https://www.freightwaves.com/news/diesel-price-declines-picking-up-pace",
-   "source": "FreightWaves",
-   "date": "2026-11-24T21:49:41.000Z",
-   "topic": "commodities",
-   "categories": [
-    "freight",
-    "energy",
-    "contracts"
-   ],
-   "official": false
-  },
-  {
-   "title": "RICO Lawsuit: Are Major Freight Brokers Manipulating the Market?",
-   "url": "https://www.freightwaves.com/news/rico-lawsuit-are-major-freight-brokers-manipulating-the-market",
-   "source": "FreightWaves",
-   "date": "2026-11-24T19:45:31.000Z",
-   "topic": "commodities",
-   "categories": [
-    "freight",
-    "energy",
-    "compliance",
-    "talent"
-   ],
-   "official": false
-  },
-  {
-   "title": "Stop Fleet Fraud! AI Voice Agents Streamline Repairs",
-   "url": "https://www.freightwaves.com/news/stop-fleet-fraud-ai-voice-agents-streamline-repairs",
-   "source": "FreightWaves",
-   "date": "2026-11-24T19:44:57.000Z",
-   "topic": "commodities",
-   "categories": [
-    "freight",
-    "energy",
-    "proc-tech",
-    "ai"
-   ],
-   "official": false
-  },
-  {
-   "title": "Trucking Tightens as Rail Volume Surges",
-   "url": "https://www.freightwaves.com/news/trucking-tightens-as-rail-volume-surges",
-   "source": "FreightWaves",
-   "date": "2026-11-24T19:43:35.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "freight",
-    "contracts",
-    "spend",
-    "manufacturing",
-    "deals"
-   ],
-   "official": false
-  },
-  {
-   "title": "J.B. Hunt urges STB to reject Union Pacific–Norfolk Southern merger",
-   "url": "https://www.freightwaves.com/news/j-b-hunt-urges-stb-to-reject-union-pacific-norfolk-southern-merger",
-   "source": "FreightWaves",
-   "date": "2026-11-24T19:24:27.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "freight",
-    "compliance",
-    "deals"
-   ],
-   "official": false
-  },
-  {
-   "title": "SONAR PPI Outlook Holds Strong at 76 Despite Narrowing Rate Spread",
-   "url": "https://www.freightwaves.com/news/sonar-ppi-outlook-holds-strong-at-76-despite-narrowing-rate-spread",
-   "source": "FreightWaves",
-   "date": "2026-11-24T18:20:02.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "freight",
-    "contracts"
-   ],
-   "official": false
-  },
-  {
-   "title": "Rail Merger Risks Soaring Costs for Small Shippers",
-   "url": "https://www.freightwaves.com/news/rail-merger-risks-soaring-costs-for-small-shippers",
-   "source": "FreightWaves",
-   "date": "2026-11-24T17:52:36.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "freight",
-    "supplier-risk",
-    "talent",
-    "deals"
-   ],
-   "official": false
-  },
-  {
-   "title": "Consumer Spending: Why Key Sectors Are Down 10%",
-   "url": "https://www.freightwaves.com/news/consumer-spending-why-key-sectors-are-down-10",
-   "source": "FreightWaves",
-   "date": "2026-11-24T17:52:06.000Z",
-   "topic": "ai-procurement",
-   "categories": [
-    "freight",
-    "spend",
-    "ai",
-    "food-ag",
-    "healthcare"
-   ],
-   "official": false
-  },
-  {
-   "title": "Reefer Rejections DOUBLE YoY: Holiday Capacity Crisis Looms",
-   "url": "https://www.freightwaves.com/news/reefer-rejections-double-yoy-holiday-capacity-crisis-looms",
-   "source": "FreightWaves",
-   "date": "2026-11-24T17:50:59.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "freight",
-    "contracts",
-    "manufacturing"
-   ],
-   "official": false
-  },
-  {
-   "title": "US manufacturing leaders urge policy reform to counter China",
-   "url": "https://www.manufacturingdive.com/news/us-manufacturing-leaders-urge-policy-reform-counter-china-house-committee/875612/",
-   "source": "Manufacturing Dive",
-   "date": "2026-11-24T17:24:00.000Z",
-   "topic": "tariffs-trade",
-   "categories": [
-    "manufacturing"
    ],
    "official": false
   }
