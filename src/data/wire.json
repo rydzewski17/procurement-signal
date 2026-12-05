@@ -1,6 +1,115 @@
 {
- "updated": "2026-12-04T18:59:24.778Z",
+ "updated": "2026-12-05T18:45:23.030Z",
  "items": [
+  {
+   "title": "Donald Nchamukong: Final Debarment Order",
+   "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24727/donald-nchamukong-final-debarment-order",
+   "source": "Federal Register · Health and Human Services Department",
+   "date": "2026-12-07T12:00:00.000Z",
+   "topic": "tariffs-trade",
+   "categories": [
+    "tariffs"
+   ],
+   "official": true
+  },
+  {
+   "title": "Notice of Clarifications to the Harmonized Tariff Schedule of the United States for Duties Imposed by Presidential Proclamation 11052",
+   "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24712/notice-of-clarifications-to-the-harmonized-tariff-schedule-of-the-united-states-for-duties-imposed",
+   "source": "Federal Register · Commerce Department",
+   "date": "2026-12-07T12:00:00.000Z",
+   "topic": "tariffs-trade",
+   "categories": [
+    "tariffs"
+   ],
+   "official": true
+  },
+  {
+   "title": "Self-Regulatory Organizations: Long-Term Stock Exchange, Inc.; Notice of Filing of Proposed Rule Change To Adopt a Voluntary Listing Segment With Standards Applicable To Operating Companies That Build or Rely Upon Artificial Intelligence Systems",
+   "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24702/self-regulatory-organizations-long-term-stock-exchange-inc-notice-of-filing-of-proposed-rule-change",
+   "source": "Federal Register · Securities and Exchange Commission",
+   "date": "2026-12-07T12:00:00.000Z",
+   "topic": "tariffs-trade",
+   "categories": [
+    "tariffs",
+    "ai",
+    "compliance"
+   ],
+   "official": true
+  },
+  {
+   "title": "Certain Balloon Dilation Devices, Systems, and Components Thereof; Notice of a Final Determination Finding a Violation of Section 337; Issuance of a Limited Exclusion Order and a Cease and Desist Order; Termination of Investigation",
+   "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24723/certain-balloon-dilation-devices-systems-and-components-thereof-notice-of-a-final-determination",
+   "source": "Federal Register · International Trade Commission",
+   "date": "2026-12-07T12:00:00.000Z",
+   "topic": "tariffs-trade",
+   "categories": [
+    "tariffs",
+    "deals"
+   ],
+   "official": true
+  },
+  {
+   "title": "Samsara adds autonomous trucks to its safety and ELD tools",
+   "url": "https://www.freightwaves.com/news/samsara-autonomous-trucks-eld",
+   "source": "FreightWaves",
+   "date": "2026-12-05T13:00:00.000Z",
+   "topic": "ai-procurement",
+   "categories": [
+    "freight",
+    "ai",
+    "semis"
+   ],
+   "official": false
+  },
+  {
+   "title": "Nebraska troopers find $119K in stolen copper inside semi with fake plates",
+   "url": "https://www.freightwaves.com/news/nebraska-troopers-find-119k-in-stolen-copper-inside-semi-with-fake-plates",
+   "source": "FreightWaves",
+   "date": "2026-12-05T11:00:00.000Z",
+   "topic": "commodities",
+   "categories": [
+    "freight",
+    "metals",
+    "deals"
+   ],
+   "official": false
+  },
+  {
+   "title": "Broker transparency rule out of OMB review, heads toward release",
+   "url": "https://www.freightwaves.com/news/broker-transparency-rule-out-of-omb-review-heads-toward-release",
+   "source": "FreightWaves",
+   "date": "2026-12-05T00:30:00.000Z",
+   "topic": "public-sector",
+   "categories": [
+    "freight",
+    "public-sector"
+   ],
+   "official": false
+  },
+  {
+   "title": "Amazon prepares to launch drone delivery in Australia",
+   "url": "https://www.freightwaves.com/news/amazon-prepares-to-launch-drone-delivery-in-australia",
+   "source": "FreightWaves",
+   "date": "2026-12-04T19:19:14.000Z",
+   "topic": "proc-tech",
+   "categories": [
+    "freight"
+   ],
+   "official": false
+  },
+  {
+   "title": "ATA warns PRO Act threatens trucking’s independent contractor model",
+   "url": "https://www.freightwaves.com/news/ata-warns-pro-act-threatens-truckings-independent-contractor-model",
+   "source": "FreightWaves",
+   "date": "2026-12-04T19:03:39.000Z",
+   "topic": "public-sector",
+   "categories": [
+    "freight",
+    "contracts",
+    "public-sector"
+   ],
+   "official": false
+  },
   {
    "title": "Manufacturing industry added 13K jobs in November",
    "url": "https://www.manufacturingdive.com/news/bls-manufacturing-employment-situation-november-jolts-october-2026/876348/",
@@ -169,7 +278,7 @@
    "official": false
   },
   {
-   "title": "ASCM’s Eshkenazi says AI built on bad processes and data won’t work",
+   "title": "ASCM says AI built on bad processes and data won’t work",
    "url": "https://www.freightwaves.com/news/ascm-eshkenazi-ai-supply-chain-maturity",
    "source": "FreightWaves",
    "date": "2026-12-04T13:00:00.000Z",
@@ -612,120 +721,6 @@
     "food-ag"
    ],
    "official": false
-  },
-  {
-   "title": "Optym pairs AI agents with its optimization engine as it pushes into truckload",
-   "url": "https://www.freightwaves.com/news/optym-ai-agents-truckload-optimization",
-   "source": "FreightWaves",
-   "date": "2026-12-03T12:30:00.000Z",
-   "topic": "ai-procurement",
-   "categories": [
-    "freight",
-    "ai"
-   ],
-   "official": false
-  },
-  {
-   "title": "Walmart obtains permit to open Massachusetts e-commerce fulfillment site",
-   "url": "https://www.supplychaindive.com/news/walmart-obtains-permit-to-open-massachusetts-e-commerce-fulfillment-site/876170/",
-   "source": "Supply Chain Dive",
-   "date": "2026-12-03T12:29:00.000Z",
-   "topic": "ai-procurement",
-   "categories": [
-    "warehousing"
-   ],
-   "official": false
-  },
-  {
-   "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Cambodia Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
-   "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24559/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
-   "source": "Federal Register · Trade Representative, Office of United States",
-   "date": "2026-12-03T12:00:00.000Z",
-   "topic": "tariffs-trade",
-   "categories": [
-    "tariffs",
-    "manufacturing",
-    "deals"
-   ],
-   "official": true
-  },
-  {
-   "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Taiwan Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
-   "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24558/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
-   "source": "Federal Register · Trade Representative, Office of United States",
-   "date": "2026-12-03T12:00:00.000Z",
-   "topic": "tariffs-trade",
-   "categories": [
-    "tariffs",
-    "manufacturing",
-    "deals"
-   ],
-   "official": true
-  },
-  {
-   "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Korea Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
-   "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24555/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
-   "source": "Federal Register · Trade Representative, Office of United States",
-   "date": "2026-12-03T12:00:00.000Z",
-   "topic": "tariffs-trade",
-   "categories": [
-    "tariffs",
-    "manufacturing",
-    "deals"
-   ],
-   "official": true
-  },
-  {
-   "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Thailand Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
-   "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24554/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
-   "source": "Federal Register · Trade Representative, Office of United States",
-   "date": "2026-12-03T12:00:00.000Z",
-   "topic": "tariffs-trade",
-   "categories": [
-    "tariffs",
-    "manufacturing",
-    "deals"
-   ],
-   "official": true
-  },
-  {
-   "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Japan Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
-   "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24551/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
-   "source": "Federal Register · Trade Representative, Office of United States",
-   "date": "2026-12-03T12:00:00.000Z",
-   "topic": "tariffs-trade",
-   "categories": [
-    "tariffs",
-    "manufacturing",
-    "deals"
-   ],
-   "official": true
-  },
-  {
-   "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of India Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
-   "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24550/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
-   "source": "Federal Register · Trade Representative, Office of United States",
-   "date": "2026-12-03T12:00:00.000Z",
-   "topic": "tariffs-trade",
-   "categories": [
-    "tariffs",
-    "manufacturing",
-    "deals"
-   ],
-   "official": true
-  },
-  {
-   "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Bangladesh Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
-   "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24548/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
-   "source": "Federal Register · Trade Representative, Office of United States",
-   "date": "2026-12-03T12:00:00.000Z",
-   "topic": "tariffs-trade",
-   "categories": [
-    "tariffs",
-    "manufacturing",
-    "deals"
-   ],
-   "official": true
   }
  ]
 }
