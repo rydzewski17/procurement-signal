@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T18:45:23.030Z",
+ "updated": "2026-12-06T18:42:28.472Z",
  "items": [
   {
    "title": "Donald Nchamukong: Final Debarment Order",
@@ -47,6 +47,30 @@
     "deals"
    ],
    "official": true
+  },
+  {
+   "title": "Borderlands Mexico: Breaking the border’s ‘digital wall’ could transform trucking gateways",
+   "url": "https://www.freightwaves.com/news/borderlands-mexico-breaking-the-borders-digital-wall-could-transform-trucking-gateways",
+   "source": "FreightWaves",
+   "date": "2026-12-06T12:00:00.000Z",
+   "topic": "tariffs-trade",
+   "categories": [
+    "tariffs",
+    "freight",
+    "public-sector"
+   ],
+   "official": false
+  },
+  {
+   "title": "Spot and rejection rate separation suggests shipper strategy shift",
+   "url": "https://www.freightwaves.com/news/spot-and-rejection-rate-separation-suggests-shipper-strategy-shift",
+   "source": "FreightWaves",
+   "date": "2026-12-06T01:30:00.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "freight"
+   ],
+   "official": false
   },
   {
    "title": "Samsara adds autonomous trucks to its safety and ELD tools",
@@ -696,29 +720,6 @@
    "categories": [
     "freight",
     "supplier-risk"
-   ],
-   "official": false
-  },
-  {
-   "title": "Why safer trucking fleets pay less per truck for insurance",
-   "url": "https://www.freightwaves.com/news/acrisure-trucking-insurance-cost-per-truck",
-   "source": "FreightWaves",
-   "date": "2026-12-03T13:00:00.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "freight"
-   ],
-   "official": false
-  },
-  {
-   "title": "J&J Snack Foods tackles rising freight costs with leaner shipping",
-   "url": "https://www.supplychaindive.com/news/jj-snack-foods-tackles-rising-freight-costs-with-leaner-shipping/876202/",
-   "source": "Supply Chain Dive",
-   "date": "2026-12-03T12:34:00.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "freight",
-    "food-ag"
    ],
    "official": false
   }
