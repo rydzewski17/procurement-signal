@@ -1,6 +1,237 @@
 {
- "updated": "2026-12-06T18:42:28.472Z",
+ "updated": "2026-12-07T23:47:28.478Z",
  "items": [
+  {
+   "title": "Bluecore floating nuclear plant for port power nears testing and NRC regulatory review",
+   "url": "https://www.freightwaves.com/news/bluecore-floating-nuclear-plant-for-port-power-nears-testing-and-nrc-regulatory-review",
+   "source": "FreightWaves",
+   "date": "2026-12-07T22:22:20.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "freight",
+    "manufacturing",
+    "compliance"
+   ],
+   "official": false
+  },
+  {
+   "title": "Judge tosses $714K lawsuit against Uber Freight over Lululemon and Urban Outfitters thefts",
+   "url": "https://www.freightwaves.com/news/judge-tosses-714k-lawsuit-against-uber-freight-over-lululemon-and-urban-outfitters-thefts",
+   "source": "FreightWaves",
+   "date": "2026-12-07T22:06:23.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "freight"
+   ],
+   "official": false
+  },
+  {
+   "title": "Penske adds Cummins X15N natural gas trucks to lease fleet",
+   "url": "https://www.freightwaves.com/news/penske-clean-energy-x15n-rng-lease",
+   "source": "FreightWaves",
+   "date": "2026-12-07T21:16:25.000Z",
+   "topic": "commodities",
+   "categories": [
+    "freight",
+    "energy"
+   ],
+   "official": false
+  },
+  {
+   "title": "Truckers cited for ELD tampering have 56% higher crash rate, study finds",
+   "url": "https://www.freightwaves.com/news/truckers-cited-for-eld-tampering-have-56-higher-crash-rate-study-finds",
+   "source": "FreightWaves",
+   "date": "2026-12-07T21:03:28.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "freight",
+    "supplier-risk",
+    "semis"
+   ],
+   "official": false
+  },
+  {
+   "title": "Driver abandons box truck carrying nearly $168K in stolen Adidas shoes",
+   "url": "https://www.freightwaves.com/news/driver-abandons-box-truck-carrying-nearly-168k-in-stolen-adidas-shoes",
+   "source": "FreightWaves",
+   "date": "2026-12-07T19:00:02.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "freight"
+   ],
+   "official": false
+  },
+  {
+   "title": "Cheaper Ocean Freight Is Coming in 2027. Shippers Aren’t Counting on It",
+   "url": "https://www.freightwaves.com/news/cheaper-ocean-freight-is-coming-in-2027-shippers-arent-counting-on-it",
+   "source": "FreightWaves",
+   "date": "2026-12-07T17:40:52.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "freight",
+    "supplier-risk"
+   ],
+   "official": false
+  },
+  {
+   "title": "ArcBest sees slowdown in LTL growth rates during November",
+   "url": "https://www.freightwaves.com/news/arcbest-sees-slowdown-in-ltl-growth-rates-during-november",
+   "source": "FreightWaves",
+   "date": "2026-12-07T17:23:09.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "freight",
+    "deals"
+   ],
+   "official": false
+  },
+  {
+   "title": "Physical AI funding surged in 2026, driven by Bezos’ Prometheus startup",
+   "url": "https://www.manufacturingdive.com/news/physical-ai-funding-surge-2026-bezos-prometheus-startup/876554/",
+   "source": "Manufacturing Dive",
+   "date": "2026-12-07T17:07:00.000Z",
+   "topic": "ai-procurement",
+   "categories": [
+    "freight",
+    "ai",
+    "manufacturing",
+    "public-sector"
+   ],
+   "official": false
+  },
+  {
+   "title": "Volvo opens $700M Class 8 truck plant in Mexico",
+   "url": "https://www.freightwaves.com/news/volvo-opens-700m-class-8-truck-plant-in-mexico",
+   "source": "FreightWaves",
+   "date": "2026-12-07T16:56:07.000Z",
+   "topic": "tariffs-trade",
+   "categories": [
+    "tariffs",
+    "freight",
+    "manufacturing"
+   ],
+   "official": false
+  },
+  {
+   "title": "Cathay Pacific taps subsidiary to operate A330 cargo jet across SE Asia",
+   "url": "https://www.freightwaves.com/news/cathay-pacific-taps-subsidiary-to-operate-a330-cargo-jet-across-se-asia",
+   "source": "FreightWaves",
+   "date": "2026-12-07T16:10:57.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "freight"
+   ],
+   "official": false
+  },
+  {
+   "title": "US maritime regulator probes MSC–Zim capacity deal and blank-sailing reports",
+   "url": "https://www.freightwaves.com/news/us-maritime-regulator-probes-msc-zim-capacity-deal-and-blank-sailing-reports",
+   "source": "FreightWaves",
+   "date": "2026-12-07T14:59:07.000Z",
+   "topic": "public-sector",
+   "categories": [
+    "freight",
+    "manufacturing",
+    "public-sector",
+    "compliance"
+   ],
+   "official": false
+  },
+  {
+   "title": "Carrier vetting importance surges; one broker discloses its guidelines",
+   "url": "https://www.freightwaves.com/news/carrier-vetting-importance-surges-one-broker-discloses-its-guidelines",
+   "source": "FreightWaves",
+   "date": "2026-12-07T14:58:31.000Z",
+   "topic": "tariffs-trade",
+   "categories": [
+    "freight"
+   ],
+   "official": false
+  },
+  {
+   "title": "The Hidden Profit in Purchasing",
+   "url": "https://cpostrategy.media/blog/2026/12/07/the-hidden-profit-in-purchasing/",
+   "source": "CPO Strategy",
+   "date": "2026-12-07T14:58:24.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "healthcare"
+   ],
+   "official": false
+  },
+  {
+   "title": "Mars inks California solar deal to cut supply chain emissions",
+   "url": "https://www.supplychaindive.com/news/mars-inks-california-solar-deal-to-cut-supply-chain-emissions/876482/",
+   "source": "Supply Chain Dive",
+   "date": "2026-12-07T14:57:00.000Z",
+   "topic": "esg-regulation",
+   "categories": [
+    "sustainability"
+   ],
+   "official": false
+  },
+  {
+   "title": "Earlier Lunar New Year could squeeze supply chains in Q1",
+   "url": "https://www.supplychaindive.com/news/earlier-lunar-new-year-could-squeeze-supply-chains-in-q1/876095/",
+   "source": "Supply Chain Dive",
+   "date": "2026-12-07T14:29:00.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "freight",
+    "manufacturing"
+   ],
+   "official": false
+  },
+  {
+   "title": "Parcel locker-in-a-box tested as construction site delivery option",
+   "url": "https://www.freightwaves.com/news/parcel-locker-in-a-box-tested-as-construction-site-delivery-option",
+   "source": "FreightWaves",
+   "date": "2026-12-07T14:26:43.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "freight"
+   ],
+   "official": false
+  },
+  {
+   "title": "USPS projects more package shipping revenue in FY27, but a bigger net loss",
+   "url": "https://www.supplychaindive.com/news/usps-projects-more-package-shipping-revenue-in-fy27-but-a-bigger-net-loss/876276/",
+   "source": "Supply Chain Dive",
+   "date": "2026-12-07T14:23:01.000Z",
+   "topic": "commodities",
+   "categories": [
+    "freight",
+    "contracts",
+    "public-sector",
+    "deals"
+   ],
+   "official": false
+  },
+  {
+   "title": "UK e-commerce warehouse faces uncertain future after NIMBY pushback",
+   "url": "https://www.freightwaves.com/news/uk-e-commerce-warehouse-faces-uncertain-future-after-nimby-pushback",
+   "source": "FreightWaves",
+   "date": "2026-12-07T13:44:30.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "freight",
+    "warehousing"
+   ],
+   "official": false
+  },
+  {
+   "title": "DOJ delays comment on high-stakes Union Pacific-Norfolk Southern railroad merger until January 15",
+   "url": "https://www.freightwaves.com/news/doj-delays-comment-on-high-stakes-union-pacific-norfolk-southern-railroad-merger-until-january-15",
+   "source": "FreightWaves",
+   "date": "2026-12-07T12:00:00.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "freight",
+    "supplier-risk",
+    "deals"
+   ],
+   "official": false
+  },
   {
    "title": "Donald Nchamukong: Final Debarment Order",
    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24727/donald-nchamukong-final-debarment-order",
@@ -47,6 +278,17 @@
     "deals"
    ],
    "official": true
+  },
+  {
+   "title": "How goods-to-person automation helps distributors increase throughput without adding space",
+   "url": "https://www.supplychaindive.com/spons/how-goods-to-person-automation-helps-distributors-increase-throughput-witho/876017/",
+   "source": "Supply Chain Dive",
+   "date": "2026-12-07T10:00:00.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "ai"
+   ],
+   "official": false
   },
   {
    "title": "Borderlands Mexico: Breaking the border’s ‘digital wall’ could transform trucking gateways",
@@ -477,249 +719,6 @@
     "warehousing",
     "public-sector",
     "healthcare"
-   ],
-   "official": false
-  },
-  {
-   "title": "Shein faces $100M FTC settlement over supply chain, cotton-origin claims",
-   "url": "https://www.supplychaindive.com/news/shein-faces-100m-ftc-settlement-over-supply-chain-cotton-origin-claims/876225/",
-   "source": "Supply Chain Dive",
-   "date": "2026-12-03T21:02:00.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "sourcing",
-    "public-sector"
-   ],
-   "official": false
-  },
-  {
-   "title": "ATA brings Truck Parking Club’s 8,000 locations to fleets",
-   "url": "https://www.freightwaves.com/news/ata-truck-parking-club-corporate-partnership",
-   "source": "FreightWaves",
-   "date": "2026-12-03T20:45:47.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "freight"
-   ],
-   "official": false
-  },
-  {
-   "title": "Super El Niño Triggers 6.66 Inches Rain in SoCal",
-   "url": "https://www.freightwaves.com/news/super-el-nino-triggers-6-66-inches-rain-in-socal",
-   "source": "FreightWaves",
-   "date": "2026-12-03T20:19:15.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "freight",
-    "supplier-risk"
-   ],
-   "official": false
-  },
-  {
-   "title": "Why Trucking Capacity Is Breaking Right Now",
-   "url": "https://www.freightwaves.com/news/why-trucking-capacity-is-breaking-right-now",
-   "source": "FreightWaves",
-   "date": "2026-12-03T20:18:05.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "freight",
-    "manufacturing"
-   ],
-   "official": false
-  },
-  {
-   "title": "Why Freight Spot Rates Will Drop 30% by 2027",
-   "url": "https://www.freightwaves.com/news/why-freight-spot-rates-will-drop-30-by-2027",
-   "source": "FreightWaves",
-   "date": "2026-12-03T20:17:42.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "freight",
-    "supplier-risk",
-    "contracts",
-    "manufacturing"
-   ],
-   "official": false
-  },
-  {
-   "title": "Uber Freight forecasts 12.5% jump in truckload contract rates in 2027",
-   "url": "https://www.freightwaves.com/news/uber-freight-forecasts-12-5-jump-in-truckload-contract-rates-in-2027",
-   "source": "FreightWaves",
-   "date": "2026-12-03T19:00:00.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "freight",
-    "contracts",
-    "manufacturing"
-   ],
-   "official": false
-  },
-  {
-   "title": "Kleinschmidt backs Tabi Connect with Series A investment, eyes 2027 rollout of quote-time capacity tool",
-   "url": "https://www.freightwaves.com/news/kleinschmidt-backs-tabi-connect-with-series-a-investment-eyes-2027-rollout-of-quote-time-capacity-tool",
-   "source": "FreightWaves",
-   "date": "2026-12-03T18:48:45.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "freight",
-    "contracts",
-    "manufacturing",
-    "deals"
-   ],
-   "official": false
-  },
-  {
-   "title": "US manufacturers post over 4,500 layoffs in November",
-   "url": "https://www.manufacturingdive.com/news/astrazeneca-qualcomm-conagra-dole-layoffs-closings-november-2026/876227/",
-   "source": "Manufacturing Dive",
-   "date": "2026-12-03T17:36:58.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "supplier-risk",
-    "manufacturing",
-    "talent"
-   ],
-   "official": false
-  },
-  {
-   "title": "CDL arrests top 5,100 as feds ramp up trucking enforcement",
-   "url": "https://www.freightwaves.com/news/cdl-arrests-top-5100-as-feds-ramp-up-trucking-enforcement",
-   "source": "FreightWaves",
-   "date": "2026-12-03T17:24:20.000Z",
-   "topic": "public-sector",
-   "categories": [
-    "freight",
-    "public-sector"
-   ],
-   "official": false
-  },
-  {
-   "title": "Union Pacific CEO looking to make deals to help advance rail merger with Norfolk Southern",
-   "url": "https://www.freightwaves.com/news/union-pacific-ceo-looking-to-make-deals-to-help-advance-rail-merger-with-norfolk-southern",
-   "source": "FreightWaves",
-   "date": "2026-12-03T17:24:00.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "freight",
-    "compliance",
-    "talent",
-    "deals"
-   ],
-   "official": false
-  },
-  {
-   "title": "US Steel challenges Pennsylvania county’s $2.4M emissions fine",
-   "url": "https://www.manufacturingdive.com/news/us-steel-appeals-2m-emissions-fine-allegheny-county-pennsylvania/876275/",
-   "source": "Manufacturing Dive",
-   "date": "2026-12-03T17:20:00.000Z",
-   "topic": "commodities",
-   "categories": [
-    "metals",
-    "manufacturing",
-    "sustainability"
-   ],
-   "official": false
-  },
-  {
-   "title": "White Paper: Q4 2026 Carrier Rate Report",
-   "url": "https://www.freightwaves.com/news/white-paper-q4-2026-carrier-rate-report",
-   "source": "FreightWaves",
-   "date": "2026-12-03T16:41:46.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "freight"
-   ],
-   "official": false
-  },
-  {
-   "title": "White Paper: Q4 2026 Shipper Rate Report",
-   "url": "https://www.freightwaves.com/news/white-paper-q4-2026-shipper-rate-report",
-   "source": "FreightWaves",
-   "date": "2026-12-03T16:35:45.000Z",
-   "topic": "proc-tech",
-   "categories": [
-    "freight",
-    "proc-tech"
-   ],
-   "official": false
-  },
-  {
-   "title": "White Paper: Q4 2026 Freight Brokerage Rate Report",
-   "url": "https://www.freightwaves.com/news/white-paper-q4-2026-freight-brokerage-rate-report",
-   "source": "FreightWaves",
-   "date": "2026-12-03T16:24:53.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "freight"
-   ],
-   "official": false
-  },
-  {
-   "title": "Old Dominion extends positive LTL tonnage streak to 3 months",
-   "url": "https://www.freightwaves.com/news/old-dominion-extends-positive-ltl-tonnage-streak-to-3-months",
-   "source": "FreightWaves",
-   "date": "2026-12-03T16:02:22.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "freight"
-   ],
-   "official": false
-  },
-  {
-   "title": "J&J invests $850M to expand manufacturing in California, Puerto Rico",
-   "url": "https://www.manufacturingdive.com/news/jj-invests-850m-to-expand-manufacturing-in-california-puerto-rico/876251/",
-   "source": "Manufacturing Dive",
-   "date": "2026-12-03T15:33:14.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "spend",
-    "manufacturing",
-    "deals"
-   ],
-   "official": false
-  },
-  {
-   "title": "Paper, plastic groups respond to new tariff proposal",
-   "url": "https://www.supplychaindive.com/news/paper-plastic-groups-respond-to-new-tariff-proposal/876135/",
-   "source": "Supply Chain Dive",
-   "date": "2026-12-03T14:53:38.000Z",
-   "topic": "tariffs-trade",
-   "categories": [
-    "tariffs"
-   ],
-   "official": false
-  },
-  {
-   "title": "US rail freight climbs 6.6% in latest week as intermodal surges 10%",
-   "url": "https://www.freightwaves.com/news/us-rail-freight-climbs-6-6-in-latest-week-as-intermodal-surges-10",
-   "source": "FreightWaves",
-   "date": "2026-12-03T14:27:31.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "freight"
-   ],
-   "official": false
-  },
-  {
-   "title": "UPS worker admitted stealing $46K in Pokémon cards, affidavit says",
-   "url": "https://www.freightwaves.com/news/ups-worker-admitted-stealing-46k-in-pokemon-cards-affidavit-says",
-   "source": "FreightWaves",
-   "date": "2026-12-03T13:51:54.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "freight"
-   ],
-   "official": false
-  },
-  {
-   "title": "Closing the Gap Between Yard and Transportation",
-   "url": "https://www.freightwaves.com/news/closing-the-gap-between-yard-and-transportation",
-   "source": "FreightWaves",
-   "date": "2026-12-03T13:40:45.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "freight",
-    "supplier-risk"
    ],
    "official": false
   }
