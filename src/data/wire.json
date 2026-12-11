@@ -1,6 +1,565 @@
 {
- "updated": "2026-12-10T00:51:21.385Z",
+ "updated": "2026-12-11T03:21:00.760Z",
  "items": [
+  {
+   "title": "Nuclear verdict for TQL; says it was hit by double-brokering",
+   "url": "https://www.freightwaves.com/news/nuclear-verdict-for-tql-says-it-was-hit-by-double-brokering",
+   "source": "FreightWaves",
+   "date": "2026-12-10T22:32:06.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "freight"
+   ],
+   "official": false
+  },
+  {
+   "title": "PepsiCo puts food, beverage supply chain combination on ice",
+   "url": "https://www.supplychaindive.com/news/pepsico-puts-food-beverage-supply-chain-combination-on-ice/876975/",
+   "source": "Supply Chain Dive",
+   "date": "2026-12-10T21:30:00.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "talent",
+    "food-ag"
+   ],
+   "official": false
+  },
+  {
+   "title": "Texas-based carrier with 71 trucks, 66 drivers shuts down",
+   "url": "https://www.freightwaves.com/news/texas-based-carrier-with-71-trucks-66-drivers-shuts-down",
+   "source": "FreightWaves",
+   "date": "2026-12-10T21:22:02.000Z",
+   "topic": "public-sector",
+   "categories": [
+    "freight",
+    "public-sector"
+   ],
+   "official": false
+  },
+  {
+   "title": "Diesel Down $1 in 5 Weeks: Why Oil Could Snap Back",
+   "url": "https://www.freightwaves.com/news/diesel-down-1-in-5-weeks-why-oil-could-snap-back",
+   "source": "FreightWaves",
+   "date": "2026-12-10T19:44:11.000Z",
+   "topic": "commodities",
+   "categories": [
+    "freight",
+    "energy",
+    "supplier-risk"
+   ],
+   "official": false
+  },
+  {
+   "title": "Shippers Are Screaming: Freight Capacity Crunch is Here",
+   "url": "https://www.freightwaves.com/news/shippers-are-screaming-freight-capacity-crunch-is-here",
+   "source": "FreightWaves",
+   "date": "2026-12-10T19:43:17.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "freight",
+    "manufacturing"
+   ],
+   "official": false
+  },
+  {
+   "title": "Spot Warehousing Index: 2% Market With Big Freight Impact",
+   "url": "https://www.freightwaves.com/news/spot-warehousing-index-2-market-with-big-freight-impact",
+   "source": "FreightWaves",
+   "date": "2026-12-10T19:42:44.000Z",
+   "topic": "commodities",
+   "categories": [
+    "freight",
+    "talent"
+   ],
+   "official": false
+  },
+  {
+   "title": "Are Load Boards Now Brokers? FMCSA Rule Shock",
+   "url": "https://www.freightwaves.com/news/are-load-boards-now-brokers-fmcsa-rule-shock",
+   "source": "FreightWaves",
+   "date": "2026-12-10T19:41:35.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "freight"
+   ],
+   "official": false
+  },
+  {
+   "title": "Minimal joins growing field of startups building road-going delivery bots",
+   "url": "https://www.freightwaves.com/news/minimal-bot-autonomous-delivery-vehicle",
+   "source": "FreightWaves",
+   "date": "2026-12-10T19:40:59.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "freight"
+   ],
+   "official": false
+  },
+  {
+   "title": "U.S. Rail Traffic Surges: The Best November Ever",
+   "url": "https://www.freightwaves.com/news/u-s-rail-traffic-surges-the-best-november-ever",
+   "source": "FreightWaves",
+   "date": "2026-12-10T19:40:08.000Z",
+   "topic": "commodities",
+   "categories": [
+    "freight",
+    "metals"
+   ],
+   "official": false
+  },
+  {
+   "title": "106,500 Trucks Gone: What FMCSA Data Misses",
+   "url": "https://www.freightwaves.com/news/106500-trucks-gone-what-fmcsa-data-misses",
+   "source": "FreightWaves",
+   "date": "2026-12-10T19:39:01.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "freight",
+    "manufacturing"
+   ],
+   "official": false
+  },
+  {
+   "title": "J.B. Hunt’s New AI Fixes Freight Invoicing",
+   "url": "https://www.freightwaves.com/news/j-b-hunts-new-ai-fixes-freight-invoicing",
+   "source": "FreightWaves",
+   "date": "2026-12-10T19:38:27.000Z",
+   "topic": "ai-procurement",
+   "categories": [
+    "freight",
+    "contracts",
+    "proc-tech",
+    "ai",
+    "talent",
+    "deals"
+   ],
+   "official": false
+  },
+  {
+   "title": "December Freight Peak Is Here & Rates Are Moving Up!",
+   "url": "https://www.freightwaves.com/news/december-freight-peak-is-here-rates-are-moving-up",
+   "source": "FreightWaves",
+   "date": "2026-12-10T19:37:28.000Z",
+   "topic": "commodities",
+   "categories": [
+    "freight",
+    "energy",
+    "contracts",
+    "manufacturing"
+   ],
+   "official": false
+  },
+  {
+   "title": "Factory reshoring push draws $64M to metals supplier Nox",
+   "url": "https://www.freightwaves.com/news/nox-metals-64m-series-a-khosla-reindustrialization",
+   "source": "FreightWaves",
+   "date": "2026-12-10T19:08:32.000Z",
+   "topic": "proc-tech",
+   "categories": [
+    "freight",
+    "metals",
+    "sourcing",
+    "manufacturing",
+    "deals"
+   ],
+   "official": false
+  },
+  {
+   "title": "How non-food CPGs are reworking supply chains to absorb rising costs",
+   "url": "https://www.supplychaindive.com/news/how-non-food-cpgs-are-reworking-supply-chains-to-absorb-rising-costs/876040/",
+   "source": "Supply Chain Dive",
+   "date": "2026-12-10T18:58:00.000Z",
+   "topic": "commodities",
+   "categories": [
+    "freight",
+    "sourcing",
+    "contracts",
+    "food-ag"
+   ],
+   "official": false
+  },
+  {
+   "title": "Amazon testing last-mile delivery robots in Texas",
+   "url": "https://www.freightwaves.com/news/amazon-testing-last-mile-delivery-robots-in-texas",
+   "source": "FreightWaves",
+   "date": "2026-12-10T18:44:48.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "freight",
+    "deals"
+   ],
+   "official": false
+  },
+  {
+   "title": "East Coast Warehouse & Distribution grows to 14 locations, adds 5M SF after acquiring trucker P. Judge, port warehouser",
+   "url": "https://www.freightwaves.com/news/east-coast-warehouse-distribution-grows-to-14-locations-adds-5m-sf-after-acquiring-trucker-p-judge-port-warehouser",
+   "source": "FreightWaves",
+   "date": "2026-12-10T18:42:22.000Z",
+   "topic": "proc-tech",
+   "categories": [
+    "freight",
+    "warehousing"
+   ],
+   "official": false
+  },
+  {
+   "title": "Metals are the new fuel, Phoenix Tailings CEO says",
+   "url": "https://www.manufacturingdive.com/news/phoenix-tailings-ceo-nick-myers-rare-earth-metals-st-george-mining-brazil/876577/",
+   "source": "Manufacturing Dive",
+   "date": "2026-12-10T17:08:42.000Z",
+   "topic": "commodities",
+   "categories": [
+    "metals",
+    "energy",
+    "manufacturing",
+    "talent"
+   ],
+   "official": false
+  },
+  {
+   "title": "Maersk reflags ships in U.S. ahead of January port fee deadline",
+   "url": "https://www.freightwaves.com/news/maersk-reflags-ships-in-u-s-ahead-of-january-port-fee-deadline",
+   "source": "FreightWaves",
+   "date": "2026-12-10T16:15:16.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "freight"
+   ],
+   "official": false
+  },
+  {
+   "title": "NYC delivery bill allows 3rd-party operators, raises independent contractor status question",
+   "url": "https://www.freightwaves.com/news/nyc-delivery-bill-allows-3rd-party-operators-raises-independent-contractor-status-question",
+   "source": "FreightWaves",
+   "date": "2026-12-10T16:10:53.000Z",
+   "topic": "proc-tech",
+   "categories": [
+    "freight",
+    "contracts",
+    "proc-tech"
+   ],
+   "official": false
+  },
+  {
+   "title": "Trade groups urge Congress to pass Senate TSCA fee extension",
+   "url": "https://www.manufacturingdive.com/news/house-senate-cr-extending-tsca-fees-sect-8a7-march-2027-september-2031/876881/",
+   "source": "Manufacturing Dive",
+   "date": "2026-12-10T16:00:00.000Z",
+   "topic": "tariffs-trade",
+   "categories": [
+    "public-sector"
+   ],
+   "official": false
+  },
+  {
+   "title": "PsiQuantum and GlobalFoundries expand silicon photonics partnership",
+   "url": "https://www.manufacturingdive.com/news/psiquantum-globalfoundries-expand-silicon-photonics-partnership/876826/",
+   "source": "Manufacturing Dive",
+   "date": "2026-12-10T15:59:09.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "manufacturing"
+   ],
+   "official": false
+  },
+  {
+   "title": "Indiana trooper finds $1.5M in suspected cocaine during truck inspection",
+   "url": "https://www.freightwaves.com/news/indiana-trooper-finds-1-5m-in-suspected-cocaine-during-truck-inspection",
+   "source": "FreightWaves",
+   "date": "2026-12-10T15:39:23.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "freight"
+   ],
+   "official": false
+  },
+  {
+   "title": "Australia Post says 5.3M personal records exposed in cyberattack",
+   "url": "https://www.freightwaves.com/news/australia-post-says-5-3m-personal-records-exposed-in-cyberattack",
+   "source": "FreightWaves",
+   "date": "2026-12-10T15:29:21.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "freight",
+    "supplier-risk"
+   ],
+   "official": false
+  },
+  {
+   "title": "Fed raises main rate by quarter point, seeking to curb rising inflation",
+   "url": "https://www.supplychaindive.com/news/fed-raises-main-rate-by-quarter-point-seeking-to-curb-rising-inflation/876936/",
+   "source": "Supply Chain Dive",
+   "date": "2026-12-10T15:29:00.000Z",
+   "topic": "commodities",
+   "categories": [
+    "proc-tech",
+    "public-sector"
+   ],
+   "official": false
+  },
+  {
+   "title": "Amazon tests robots in Texas that can assist delivery drivers",
+   "url": "https://www.supplychaindive.com/news/amazon-tests-robots-in-texas-that-can-assist-delivery-drivers/876815/",
+   "source": "Supply Chain Dive",
+   "date": "2026-12-10T15:17:01.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "freight"
+   ],
+   "official": false
+  },
+  {
+   "title": "Retailers raise cargo import forecast, December to be busiest on record",
+   "url": "https://www.freightwaves.com/news/retailers-raise-cargo-import-forecast-december-to-be-busiest-on-record",
+   "source": "FreightWaves",
+   "date": "2026-12-10T14:43:42.000Z",
+   "topic": "tariffs-trade",
+   "categories": [
+    "freight"
+   ],
+   "official": false
+  },
+  {
+   "title": "Final Mile Grows Up: Why Big-and-Bulky Delivery Is Now a Test of Process and Speed",
+   "url": "https://www.freightwaves.com/news/final-mile-grows-up-why-big-and-bulky-delivery-is-now-a-test-of-process-and-speed",
+   "source": "FreightWaves",
+   "date": "2026-12-10T14:05:00.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "freight"
+   ],
+   "official": false
+  },
+  {
+   "title": "Six transportation firms file for bankruptcy as year-end nears",
+   "url": "https://www.freightwaves.com/news/six-transportation-firms-file-for-bankruptcy-as-year-end-nears",
+   "source": "FreightWaves",
+   "date": "2026-12-10T13:00:00.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "freight",
+    "supplier-risk"
+   ],
+   "official": false
+  },
+  {
+   "title": "Victoria’s Secret freight costs rise as some logistics go in-house",
+   "url": "https://www.supplychaindive.com/news/victorias-secret-freight-costs-rise-as-some-logistics-go-in-house/876729/",
+   "source": "Supply Chain Dive",
+   "date": "2026-12-10T12:16:00.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "freight"
+   ],
+   "official": false
+  },
+  {
+   "title": "Foreign-Trade Zone (FTZ) 84, Notification of Proposed Production Activity; Conestoga Supply, LLC; (Oil-Country Tubular Goods); Houston, Texas",
+   "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25105/foreign-trade-zone-ftz-84-notification-of-proposed-production-activity-conestoga-supply-llc",
+   "source": "Federal Register · Commerce Department",
+   "date": "2026-12-10T12:00:00.000Z",
+   "topic": "tariffs-trade",
+   "categories": [
+    "tariffs"
+   ],
+   "official": true
+  },
+  {
+   "title": "Foreign-Trade Zone (FTZ) 224, Notification of Proposed Production Activity; Jubilant HollisterStier, LLC; (Drug Products); Spokane, Washington",
+   "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25104/foreign-trade-zone-ftz-224-notification-of-proposed-production-activity-jubilant-hollisterstier-llc",
+   "source": "Federal Register · Commerce Department",
+   "date": "2026-12-10T12:00:00.000Z",
+   "topic": "tariffs-trade",
+   "categories": [
+    "tariffs",
+    "healthcare"
+   ],
+   "official": true
+  },
+  {
+   "title": "Foreign-Trade Zone (FTZ) 127, Notification of Proposed Production Activity; M.G. Suber & Associates LLC; (Firearm Kits); Columbia, South Carolina",
+   "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25103/foreign-trade-zone-ftz-127-notification-of-proposed-production-activity-mg-suber-and-associates-llc",
+   "source": "Federal Register · Commerce Department",
+   "date": "2026-12-10T12:00:00.000Z",
+   "topic": "tariffs-trade",
+   "categories": [
+    "tariffs"
+   ],
+   "official": true
+  },
+  {
+   "title": "Work Participation Rate Calculation Changes: Recalibration of the Caseload Reduction Credit and Prohibition of Small Checks in Work Participation Rate Calculation",
+   "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25055/work-participation-rate-calculation-changes-recalibration-of-the-caseload-reduction-credit-and",
+   "source": "Federal Register · Health and Human Services Department",
+   "date": "2026-12-10T12:00:00.000Z",
+   "topic": "tariffs-trade",
+   "categories": [
+    "tariffs"
+   ],
+   "official": true
+  },
+  {
+   "title": "Submission for OMB Review; 30-Day Comment Request; NIH Electronic Application System for NIH Certificates of Confidentiality (CoC)",
+   "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25054/submission-for-omb-review-30-day-comment-request-nih-electronic-application-system-for-nih",
+   "source": "Federal Register · Health and Human Services Department",
+   "date": "2026-12-10T12:00:00.000Z",
+   "topic": "tariffs-trade",
+   "categories": [
+    "tariffs",
+    "semis"
+   ],
+   "official": true
+  },
+  {
+   "title": "Certain Shopping Carts and Parts Thereof From the People's Republic of China: Initiation of Countervailing Duty Investigation",
+   "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25121/certain-shopping-carts-and-parts-thereof-from-the-peoples-republic-of-china-initiation-of",
+   "source": "Federal Register · Commerce Department",
+   "date": "2026-12-10T12:00:00.000Z",
+   "topic": "tariffs-trade",
+   "categories": [
+    "tariffs",
+    "deals"
+   ],
+   "official": true
+  },
+  {
+   "title": "Certain Shopping Carts and Parts Thereof From the People's Republic of China: Initiation of Less-Than-Fair-Value Investigation",
+   "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25120/certain-shopping-carts-and-parts-thereof-from-the-peoples-republic-of-china-initiation-of",
+   "source": "Federal Register · Commerce Department",
+   "date": "2026-12-10T12:00:00.000Z",
+   "topic": "tariffs-trade",
+   "categories": [
+    "tariffs",
+    "deals"
+   ],
+   "official": true
+  },
+  {
+   "title": "Agency Information Collection Activities; Extension; Protest (CBP Form 19)",
+   "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25060/agency-information-collection-activities-extension-protest-cbp-form-19",
+   "source": "Federal Register · Homeland Security Department",
+   "date": "2026-12-10T12:00:00.000Z",
+   "topic": "tariffs-trade",
+   "categories": [
+    "tariffs",
+    "public-sector"
+   ],
+   "official": true
+  },
+  {
+   "title": "Information Collection; Implementation of Federal Acquisition Supply Chain Security Act (FASCSA) Orders",
+   "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25112/information-collection-implementation-of-federal-acquisition-supply-chain-security-act-fascsa-orders",
+   "source": "Federal Register · Management and Budget Office",
+   "date": "2026-12-10T12:00:00.000Z",
+   "topic": "proc-tech",
+   "categories": [
+    "proc-tech",
+    "public-sector",
+    "compliance",
+    "deals"
+   ],
+   "official": true
+  },
+  {
+   "title": "Information Collection; Small Business Size Rerepresentation",
+   "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25111/information-collection-small-business-size-rerepresentation",
+   "source": "Federal Register · Management and Budget Office",
+   "date": "2026-12-10T12:00:00.000Z",
+   "topic": "proc-tech",
+   "categories": [
+    "proc-tech",
+    "public-sector",
+    "compliance",
+    "deals"
+   ],
+   "official": true
+  },
+  {
+   "title": "Information Collection; Certain Federal Acquisition Regulation Part 22 Labor Requirements",
+   "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25110/information-collection-certain-federal-acquisition-regulation-part-22-labor-requirements",
+   "source": "Federal Register · Management and Budget Office",
+   "date": "2026-12-10T12:00:00.000Z",
+   "topic": "proc-tech",
+   "categories": [
+    "proc-tech",
+    "public-sector",
+    "compliance",
+    "deals"
+   ],
+   "official": true
+  },
+  {
+   "title": "Information Collection; Certain Federal Acquisition Regulation Part 36 Construction Contract Requirements",
+   "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25109/information-collection-certain-federal-acquisition-regulation-part-36-construction-contract",
+   "source": "Federal Register · Management and Budget Office",
+   "date": "2026-12-10T12:00:00.000Z",
+   "topic": "proc-tech",
+   "categories": [
+    "contracts",
+    "proc-tech",
+    "public-sector",
+    "compliance",
+    "deals"
+   ],
+   "official": true
+  },
+  {
+   "title": "Information Collection; Place of Performance",
+   "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25108/information-collection-place-of-performance",
+   "source": "Federal Register · Management and Budget Office",
+   "date": "2026-12-10T12:00:00.000Z",
+   "topic": "proc-tech",
+   "categories": [
+    "proc-tech",
+    "public-sector",
+    "compliance",
+    "deals"
+   ],
+   "official": true
+  },
+  {
+   "title": "Information Collection; Federal Acquisition Regulation Part 3: Improper Business Practices and Personal Conflicts of Interest",
+   "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25107/information-collection-federal-acquisition-regulation-part-3-improper-business-practices-and",
+   "source": "Federal Register · Management and Budget Office",
+   "date": "2026-12-10T12:00:00.000Z",
+   "topic": "proc-tech",
+   "categories": [
+    "proc-tech",
+    "public-sector",
+    "compliance",
+    "deals"
+   ],
+   "official": true
+  },
+  {
+   "title": "Modernizing Department of Defense Profit Policy",
+   "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25087/modernizing-department-of-defense-profit-policy",
+   "source": "Federal Register · Defense Department",
+   "date": "2026-12-10T12:00:00.000Z",
+   "topic": "proc-tech",
+   "categories": [
+    "proc-tech",
+    "public-sector",
+    "compliance",
+    "deals"
+   ],
+   "official": true
+  },
+  {
+   "title": "Negotiation of a Reciprocal Defense Procurement Agreement With the United Kingdom of Great Britain and Northern Ireland",
+   "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25065/negotiation-of-a-reciprocal-defense-procurement-agreement-with-the-united-kingdom-of-great-britain",
+   "source": "Federal Register · Defense Department",
+   "date": "2026-12-10T12:00:00.000Z",
+   "topic": "proc-tech",
+   "categories": [
+    "tariffs",
+    "proc-tech",
+    "public-sector",
+    "compliance",
+    "deals"
+   ],
+   "official": true
+  },
   {
    "title": "Broker transparency: FMCSA goals shift from rate disclosure to fraud",
    "url": "https://www.freightwaves.com/news/broker-transparency-fmcsa-goals-shift-from-rate-disclosure-to-fraud",
@@ -183,553 +742,6 @@
    "categories": [
     "freight",
     "metals"
-   ],
-   "official": false
-  },
-  {
-   "title": "San Pedro Bay ports launch new truck voucher program",
-   "url": "https://www.supplychaindive.com/news/san-pedro-bay-ports-launch-new-truck-voucher-program/876810/",
-   "source": "Supply Chain Dive",
-   "date": "2026-12-09T15:00:00.000Z",
-   "topic": "commodities",
-   "categories": [
-    "freight",
-    "energy"
-   ],
-   "official": false
-  },
-  {
-   "title": "Old Dominion Freight Line adds specialized time-sensitive freight service",
-   "url": "https://www.supplychaindive.com/news/old-dominion-freight-line-adds-specialized-time-sensitive-freight-service/876697/",
-   "source": "Supply Chain Dive",
-   "date": "2026-12-09T14:50:00.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "freight"
-   ],
-   "official": false
-  },
-  {
-   "title": "CBP’s looming import rule change sparks concern among supply chain stakeholders",
-   "url": "https://www.supplychaindive.com/news/cbps-looming-import-rule-change-sparks-concern-among-supply-chain-stakehol/876706/",
-   "source": "Supply Chain Dive",
-   "date": "2026-12-09T14:38:51.000Z",
-   "topic": "tariffs-trade",
-   "categories": [
-    "freight",
-    "supplier-risk",
-    "public-sector"
-   ],
-   "official": false
-  },
-  {
-   "title": "Carrier1’s Driive: Better Days for Drivers. Better Outcomes for Fleets.",
-   "url": "https://www.freightwaves.com/news/carrier1s-driive-better-days-for-drivers-better-outcomes-for-fleets",
-   "source": "FreightWaves",
-   "date": "2026-12-09T14:03:53.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "freight",
-    "talent"
-   ],
-   "official": false
-  },
-  {
-   "title": "THE CAPACITY PURGE",
-   "url": "https://www.freightwaves.com/news/the-capacity-purge",
-   "source": "FreightWaves",
-   "date": "2026-12-09T14:00:00.000Z",
-   "topic": "public-sector",
-   "categories": [
-    "freight",
-    "supplier-risk",
-    "manufacturing",
-    "public-sector"
-   ],
-   "official": false
-  },
-  {
-   "title": "American Outdoor Brands prices tariffs into new products",
-   "url": "https://www.supplychaindive.com/news/american-outdoor-brands-prices-tariffs-into-new-products/876635/",
-   "source": "Supply Chain Dive",
-   "date": "2026-12-09T12:08:00.000Z",
-   "topic": "tariffs-trade",
-   "categories": [
-    "tariffs",
-    "sourcing",
-    "talent"
-   ],
-   "official": false
-  },
-  {
-   "title": "Prediction Markets; Public Interest Determinations",
-   "url": "https://www.federalregister.gov/documents/2026/12/09/2026-25000/prediction-markets-public-interest-determinations",
-   "source": "Federal Register · Commodity Futures Trading Commission",
-   "date": "2026-12-09T12:00:00.000Z",
-   "topic": "tariffs-trade",
-   "categories": [
-    "tariffs"
-   ],
-   "official": true
-  },
-  {
-   "title": "Notice of Receipt of Complaint; Solicitation of Comments Relating to the Public Interest",
-   "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24990/notice-of-receipt-of-complaint-solicitation-of-comments-relating-to-the-public-interest",
-   "source": "Federal Register · International Trade Commission",
-   "date": "2026-12-09T12:00:00.000Z",
-   "topic": "tariffs-trade",
-   "categories": [
-    "tariffs"
-   ],
-   "official": true
-  },
-  {
-   "title": "STB slates January environmental review meetings for Union Pacific-Norfolk Southern rail merger",
-   "url": "https://www.freightwaves.com/news/stb-slates-january-environmental-review-meetings-for-union-pacific-norfolk-southern-rail-merger",
-   "source": "FreightWaves",
-   "date": "2026-12-09T11:25:00.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "freight",
-    "deals"
-   ],
-   "official": false
-  },
-  {
-   "title": "The five data foundations to a successful procurement transformation",
-   "url": "https://cpostrategy.media/blog/2026/12/09/the-five-data-foundations-to-a-successful-procurement-transformation/",
-   "source": "CPO Strategy",
-   "date": "2026-12-09T09:30:00.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "industry"
-   ],
-   "official": false
-  },
-  {
-   "title": "FMCSA rejects HOS request, decision awaits on PAMT ask",
-   "url": "https://www.freightwaves.com/news/fmca-rejects-hos-request-decision-awaits-on-pamt-ask",
-   "source": "FreightWaves",
-   "date": "2026-12-08T22:32:15.000Z",
-   "topic": "public-sector",
-   "categories": [
-    "freight",
-    "public-sector"
-   ],
-   "official": false
-  },
-  {
-   "title": "Air cargo executive de Bruijn resurfaces at ATSG",
-   "url": "https://www.freightwaves.com/news/air-cargo-executive-de-bruijn-resurfaces-at-atsg",
-   "source": "FreightWaves",
-   "date": "2026-12-08T21:35:44.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "freight"
-   ],
-   "official": false
-  },
-  {
-   "title": "Transfix adds AI tool that turns emailed tenders into shipment drafts for brokers",
-   "url": "https://www.freightwaves.com/news/transfix-adds-ai-tool-that-turns-emailed-tenders-into-shipment-drafts-for-brokers",
-   "source": "FreightWaves",
-   "date": "2026-12-08T21:08:05.000Z",
-   "topic": "ai-procurement",
-   "categories": [
-    "freight",
-    "ai"
-   ],
-   "official": false
-  },
-  {
-   "title": "SONAR Pricing Power Index Rises to 79 as Rail Volume Surges",
-   "url": "https://www.freightwaves.com/news/sonar-pricing-power-index-rises-to-79-as-rail-volume-surges",
-   "source": "FreightWaves",
-   "date": "2026-12-08T19:51:27.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "freight",
-    "contracts"
-   ],
-   "official": false
-  },
-  {
-   "title": "Asia-West Coast container rates higher on capacity squeeze ahead of Lunar New Year rush",
-   "url": "https://www.freightwaves.com/news/asia-west-coast-container-rates-higher-on-capacity-squeeze-ahead-of-lunar-new-year-rush",
-   "source": "FreightWaves",
-   "date": "2026-12-08T18:54:27.000Z",
-   "topic": "commodities",
-   "categories": [
-    "freight",
-    "manufacturing"
-   ],
-   "official": false
-  },
-  {
-   "title": "DoorDash and Wing to bring drone delivery to 7 additional cities",
-   "url": "https://www.freightwaves.com/news/doordash-and-wing-to-bring-drone-delivery-to-7-additional-cities",
-   "source": "FreightWaves",
-   "date": "2026-12-08T18:46:08.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "freight"
-   ],
-   "official": false
-  },
-  {
-   "title": "Port Watchmen, Driverless Trucks, and the Economics of Labor Supply",
-   "url": "https://www.freightwaves.com/news/port-watchmen-driverless-trucks-and-the-economics-of-labor-supply",
-   "source": "FreightWaves",
-   "date": "2026-12-08T18:39:28.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "freight",
-    "supplier-risk",
-    "warehousing"
-   ],
-   "official": false
-  },
-  {
-   "title": "Protection Means More Than Stopping Theft",
-   "url": "https://www.freightwaves.com/news/protection-means-more-than-stopping-theft",
-   "source": "FreightWaves",
-   "date": "2026-12-08T18:33:17.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "freight",
-    "supplier-risk",
-    "ai"
-   ],
-   "official": false
-  },
-  {
-   "title": "Wabtec launches Forgeworks, targets customers as co-investors in rail innovation platform",
-   "url": "https://www.freightwaves.com/news/wabtec-launches-forgeworks-targets-customers-as-co-investors-in-rail-innovation-platform",
-   "source": "FreightWaves",
-   "date": "2026-12-08T18:06:00.000Z",
-   "topic": "proc-tech",
-   "categories": [
-    "freight",
-    "proc-tech",
-    "deals"
-   ],
-   "official": false
-  },
-  {
-   "title": "Record November as Port of Savannah container throughput jumps 13.6%",
-   "url": "https://www.freightwaves.com/news/record-november-as-port-of-savannah-container-throughput-jumps-13-6",
-   "source": "FreightWaves",
-   "date": "2026-12-08T18:00:00.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "freight"
-   ],
-   "official": false
-  },
-  {
-   "title": "Manufacturers’ Q4 outlook improves, but cost pressures remain: NAM",
-   "url": "https://www.manufacturingdive.com/news/manufacturers-q4-outlook-rises-cost-pressures-nam-tariffs/876605/",
-   "source": "Manufacturing Dive",
-   "date": "2026-12-08T17:35:04.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "manufacturing"
-   ],
-   "official": false
-  },
-  {
-   "title": "Blue Origin raises over $10B in first external funding round",
-   "url": "https://www.manufacturingdive.com/news/blue-origin-10b-funding-jeff-bezos-manufacturing-terawave-project-sunrise/876626/",
-   "source": "Manufacturing Dive",
-   "date": "2026-12-08T17:34:22.000Z",
-   "topic": "proc-tech",
-   "categories": [
-    "proc-tech",
-    "manufacturing"
-   ],
-   "official": false
-  },
-  {
-   "title": "Dollar General’s SKU cuts hit 1,600",
-   "url": "https://www.supplychaindive.com/news/dollar-generals-sku-cuts-hit-1600/876543/",
-   "source": "Supply Chain Dive",
-   "date": "2026-12-08T17:26:00.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "warehousing"
-   ],
-   "official": false
-  },
-  {
-   "title": "Trucking leaders save 11.8 hours weekly with AI, Motive survey finds",
-   "url": "https://www.freightwaves.com/news/motive-2027-fleet-outlook-ai-survey",
-   "source": "FreightWaves",
-   "date": "2026-12-08T17:10:08.000Z",
-   "topic": "ai-procurement",
-   "categories": [
-    "freight",
-    "ai"
-   ],
-   "official": false
-  },
-  {
-   "title": "FMCSA data woes cloud picture of US trucking capacity",
-   "url": "https://www.freightwaves.com/news/fmcsa-data-woes-cloud-picture-of-us-trucking-capacity",
-   "source": "FreightWaves",
-   "date": "2026-12-08T16:49:58.000Z",
-   "topic": "public-sector",
-   "categories": [
-    "freight",
-    "manufacturing",
-    "public-sector"
-   ],
-   "official": false
-  },
-  {
-   "title": "Trucker faces up to 10 years after Border Patrol finds 31 migrants aboard",
-   "url": "https://www.freightwaves.com/news/trucker-faces-up-to-10-years-after-border-patrol-finds-31-migrants-aboard",
-   "source": "FreightWaves",
-   "date": "2026-12-08T16:14:05.000Z",
-   "topic": "public-sector",
-   "categories": [
-    "freight",
-    "public-sector"
-   ],
-   "official": false
-  },
-  {
-   "title": "Diesel prices continue to fall, Chevron’s Wirth doubts ‘new normal’",
-   "url": "https://www.freightwaves.com/news/diesel-prices-continue-to-fall-chevrons-wirth-doubts-new-normal",
-   "source": "FreightWaves",
-   "date": "2026-12-08T15:56:56.000Z",
-   "topic": "commodities",
-   "categories": [
-    "freight",
-    "metals",
-    "energy"
-   ],
-   "official": false
-  },
-  {
-   "title": "The Road to Autonomy presses truck developers on driverless runs",
-   "url": "https://www.freightwaves.com/news/the-road-to-autonomy-driverless-truck-disclosure",
-   "source": "FreightWaves",
-   "date": "2026-12-08T15:26:02.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "freight"
-   ],
-   "official": false
-  },
-  {
-   "title": "NMFTA evaluates potential mixed-freight rule update",
-   "url": "https://www.supplychaindive.com/news/nmfta-evaluates-potential-mixed-freight-rule-update/876542/",
-   "source": "Supply Chain Dive",
-   "date": "2026-12-08T15:14:00.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "freight"
-   ],
-   "official": false
-  },
-  {
-   "title": "5 trends shaping today’s restaurant supply chains",
-   "url": "https://www.supplychaindive.com/news/5-trends-shaping-todays-restaurant-supply-chains/876373/",
-   "source": "Supply Chain Dive",
-   "date": "2026-12-08T15:00:00.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "freight",
-    "sourcing"
-   ],
-   "official": false
-  },
-  {
-   "title": "Amazon Shipping to raise rates, surcharges in 2027",
-   "url": "https://www.supplychaindive.com/news/amazon-shipping-to-raise-rates-surcharges-in-2027/876583/",
-   "source": "Supply Chain Dive",
-   "date": "2026-12-08T14:28:20.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "freight",
-    "contracts"
-   ],
-   "official": false
-  },
-  {
-   "title": "Seasonal Freight Capacity: Produce, Imports, and Peak Shipping Months",
-   "url": "https://www.freightwaves.com/news/seasonal-freight-capacity-produce-imports-and-peak-shipping-months",
-   "source": "FreightWaves",
-   "date": "2026-12-08T14:01:00.000Z",
-   "topic": "tariffs-trade",
-   "categories": [
-    "freight",
-    "manufacturing",
-    "food-ag"
-   ],
-   "official": false
-  },
-  {
-   "title": "Postal services rely more on parcel business even as growth slows",
-   "url": "https://www.freightwaves.com/news/postal-services-rely-more-on-parcel-business-even-as-growth-slows",
-   "source": "FreightWaves",
-   "date": "2026-12-08T13:56:57.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "freight",
-    "deals"
-   ],
-   "official": false
-  },
-  {
-   "title": "Fixing the Yard Management Bottleneck",
-   "url": "https://www.freightwaves.com/news/fixing-the-yard-management-bottleneck",
-   "source": "FreightWaves",
-   "date": "2026-12-08T13:30:52.000Z",
-   "topic": "ai-procurement",
-   "categories": [
-    "freight",
-    "ai",
-    "food-ag"
-   ],
-   "official": false
-  },
-  {
-   "title": "Spot Rates vs Tender Rejections: The Gap Explained",
-   "url": "https://www.freightwaves.com/news/spot-rates-vs-tender-rejections-the-gap-explained",
-   "source": "FreightWaves",
-   "date": "2026-12-08T13:30:00.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "freight"
-   ],
-   "official": false
-  },
-  {
-   "title": "The Golden Age of Freight Brokerage is Dead",
-   "url": "https://www.freightwaves.com/news/the-golden-age-of-freight-brokerage-is-dead",
-   "source": "FreightWaves",
-   "date": "2026-12-08T13:26:49.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "freight",
-    "deals"
-   ],
-   "official": false
-  },
-  {
-   "title": "AI agents move warehouse inventory without human sign-off",
-   "url": "https://www.freightwaves.com/news/mit-mecalux-ai-agents-warehouse-inventory",
-   "source": "FreightWaves",
-   "date": "2026-12-08T12:30:00.000Z",
-   "topic": "ai-procurement",
-   "categories": [
-    "freight",
-    "ai",
-    "warehousing"
-   ],
-   "official": false
-  },
-  {
-   "title": "FedEx to scale freighter capacity amid MD-11 phase out",
-   "url": "https://www.supplychaindive.com/news/fedex-to-scale-freighter-capacity-amid-md-11-phase-out/876462/",
-   "source": "Supply Chain Dive",
-   "date": "2026-12-08T12:06:00.000Z",
-   "topic": "proc-tech",
-   "categories": [
-    "freight",
-    "manufacturing",
-    "public-sector"
-   ],
-   "official": false
-  },
-  {
-   "title": "Procedures To Apply for Company-Specific Onshoring Agreements To Obtain Tariff Adjustments for Polysilicon and Polysilicon Derivatives Under Proclamation 11052",
-   "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24863/procedures-to-apply-for-company-specific-onshoring-agreements-to-obtain-tariff-adjustments-for",
-   "source": "Federal Register · Commerce Department",
-   "date": "2026-12-08T12:00:00.000Z",
-   "topic": "tariffs-trade",
-   "categories": [
-    "tariffs",
-    "sourcing"
-   ],
-   "official": true
-  },
-  {
-   "title": "Acknowledgment and Certification of Federal Employee Nondisclosure Obligations",
-   "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24894/acknowledgment-and-certification-of-federal-employee-nondisclosure-obligations",
-   "source": "Federal Register · Personnel Management Office",
-   "date": "2026-12-08T12:00:00.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "supplier-risk",
-    "proc-tech",
-    "public-sector",
-    "compliance",
-    "deals"
-   ],
-   "official": true
-  },
-  {
-   "title": "American Security Drone Act of 2023; Unmanned Aircraft System (UAS) List of Associated Elements",
-   "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24845/american-security-drone-act-of-2023-unmanned-aircraft-system-uas-list-of-associated-elements",
-   "source": "Federal Register · Federal Acquisition Security Council",
-   "date": "2026-12-08T12:00:00.000Z",
-   "topic": "proc-tech",
-   "categories": [
-    "proc-tech",
-    "public-sector",
-    "compliance",
-    "deals"
-   ],
-   "official": true
-  },
-  {
-   "title": "Bluecore floating nuclear plant for port power nears testing and NRC regulatory review",
-   "url": "https://www.freightwaves.com/news/bluecore-floating-nuclear-plant-for-port-power-nears-testing-and-nrc-regulatory-review",
-   "source": "FreightWaves",
-   "date": "2026-12-07T22:22:20.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "freight",
-    "manufacturing",
-    "compliance"
-   ],
-   "official": false
-  },
-  {
-   "title": "Judge tosses $714K lawsuit against Uber Freight over Lululemon and Urban Outfitters thefts",
-   "url": "https://www.freightwaves.com/news/judge-tosses-714k-lawsuit-against-uber-freight-over-lululemon-and-urban-outfitters-thefts",
-   "source": "FreightWaves",
-   "date": "2026-12-07T22:06:23.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "freight"
-   ],
-   "official": false
-  },
-  {
-   "title": "Penske adds Cummins X15N natural gas trucks to lease fleet",
-   "url": "https://www.freightwaves.com/news/penske-clean-energy-x15n-rng-lease",
-   "source": "FreightWaves",
-   "date": "2026-12-07T21:16:25.000Z",
-   "topic": "commodities",
-   "categories": [
-    "freight",
-    "energy"
-   ],
-   "official": false
-  },
-  {
-   "title": "Truckers cited for ELD tampering have 56% higher crash rate, study finds",
-   "url": "https://www.freightwaves.com/news/truckers-cited-for-eld-tampering-have-56-higher-crash-rate-study-finds",
-   "source": "FreightWaves",
-   "date": "2026-12-07T21:03:28.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "freight",
-    "supplier-risk",
-    "semis"
    ],
    "official": false
   }
