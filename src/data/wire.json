@@ -1,6 +1,344 @@
 {
- "updated": "2026-12-11T03:21:00.760Z",
+ "updated": "2026-12-12T03:17:17.913Z",
  "items": [
+  {
+   "title": "FMCSA loses again on withholding federal funding over non-domiciled dispute",
+   "url": "https://www.freightwaves.com/news/fmcsa-loses-again-on-withholding-over-non-domiciled-dispute",
+   "source": "FreightWaves",
+   "date": "2026-12-11T21:15:02.000Z",
+   "topic": "proc-tech",
+   "categories": [
+    "freight",
+    "semis",
+    "public-sector",
+    "compliance"
+   ],
+   "official": false
+  },
+  {
+   "title": "Union Pacific–Norfolk Southern merger: Regulator sets timeline for 54 condition requests",
+   "url": "https://www.freightwaves.com/news/union-pacific-norfolk-southern-merger-regulator-sets-timeline-for-54-condition-requests",
+   "source": "FreightWaves",
+   "date": "2026-12-11T21:03:12.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "freight",
+    "compliance",
+    "deals"
+   ],
+   "official": false
+  },
+  {
+   "title": "Gofo restricts heavier package entry amid peak season volume surge",
+   "url": "https://www.supplychaindive.com/news/gofo-restricts-heavier-package-entry-amid-peak-season-volume-surge/877065/",
+   "source": "Supply Chain Dive",
+   "date": "2026-12-11T20:12:00.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "freight"
+   ],
+   "official": false
+  },
+  {
+   "title": "DHL discloses system hacked by outside party",
+   "url": "https://www.freightwaves.com/news/dhl-discloses-system-hacked-by-outside-party",
+   "source": "FreightWaves",
+   "date": "2026-12-11T19:31:06.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "freight"
+   ],
+   "official": false
+  },
+  {
+   "title": "BMW to pay almost $24M for tariff evasion allegations",
+   "url": "https://www.supplychaindive.com/news/bmw-to-pay-almost-24m-for-tariff-evasion-allegations/877092/",
+   "source": "Supply Chain Dive",
+   "date": "2026-12-11T17:30:00.000Z",
+   "topic": "tariffs-trade",
+   "categories": [
+    "tariffs",
+    "freight",
+    "manufacturing"
+   ],
+   "official": false
+  },
+  {
+   "title": "FY 2027 NDAA restricts exports of advanced semiconductors",
+   "url": "https://www.manufacturingdive.com/news/fy-2027-ndaa-restricts-exports-advanced-semiconductors-nvidia/876996/",
+   "source": "Manufacturing Dive",
+   "date": "2026-12-11T16:56:09.000Z",
+   "topic": "tariffs-trade",
+   "categories": [
+    "freight",
+    "semis"
+   ],
+   "official": false
+  },
+  {
+   "title": "Raytheon boosts radar production; General Matter adds uranium facility",
+   "url": "https://www.manufacturingdive.com/news/raytheon-general-matter-uranium-expansion-bassett-mechanical-ses-radix/877079/",
+   "source": "Manufacturing Dive",
+   "date": "2026-12-11T16:48:00.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "manufacturing"
+   ],
+   "official": false
+  },
+  {
+   "title": "Passport Global to acquire UK e-commerce shipper with parent company help",
+   "url": "https://www.freightwaves.com/news/passport-global-to-acquire-uk-e-commerce-shipper-with-parent-company-help",
+   "source": "FreightWaves",
+   "date": "2026-12-11T15:48:49.000Z",
+   "topic": "proc-tech",
+   "categories": [
+    "freight",
+    "proc-tech",
+    "deals"
+   ],
+   "official": false
+  },
+  {
+   "title": "US-Mexico trade surges 33% to record $103.7B in October",
+   "url": "https://www.freightwaves.com/news/us-mexico-trade-surges-33-to-record-103-7b-in-october",
+   "source": "FreightWaves",
+   "date": "2026-12-11T15:45:19.000Z",
+   "topic": "tariffs-trade",
+   "categories": [
+    "freight"
+   ],
+   "official": false
+  },
+  {
+   "title": "Global container volumes hit record 17.89M TEUs in October, up 5.5% for the year",
+   "url": "https://www.freightwaves.com/news/global-container-volumes-hit-record-17-89m-teus-in-october-up-5-5-for-the-year",
+   "source": "FreightWaves",
+   "date": "2026-12-11T15:30:27.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "freight"
+   ],
+   "official": false
+  },
+  {
+   "title": "Amazon expands coverage of same-day delivery with fresh groceries",
+   "url": "https://www.supplychaindive.com/news/amazon-expands-coverage-of-same-day-delivery-with-fresh-groceries/876806/",
+   "source": "Supply Chain Dive",
+   "date": "2026-12-11T15:00:00.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "freight",
+    "food-ag"
+   ],
+   "official": false
+  },
+  {
+   "title": "Rail volumes climb 7.7% in Week 48, led by double-digit intermodal growth",
+   "url": "https://www.freightwaves.com/news/rail-volumes-climb-7-7-in-week-48-led-by-double-digit-intermodal-growth",
+   "source": "FreightWaves",
+   "date": "2026-12-11T14:53:11.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "freight"
+   ],
+   "official": false
+  },
+  {
+   "title": "ILWU Local 26 watchmen ratify new contract at LA-Long Beach ports",
+   "url": "https://www.freightwaves.com/news/ilwu-local-26-watchmen-ratify-new-contract-at-la-long-beach-ports-with-reported-198k-average-pay",
+   "source": "FreightWaves",
+   "date": "2026-12-11T14:15:16.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "freight",
+    "contracts"
+   ],
+   "official": false
+  },
+  {
+   "title": "TL recovery to hold through 2027 despite muted demand, blue wave",
+   "url": "https://www.freightwaves.com/news/tl-recovery-to-hold-through-2027-despite-muted-demand-blue-wave",
+   "source": "FreightWaves",
+   "date": "2026-12-11T14:08:51.000Z",
+   "topic": "supplier-risk",
+   "categories": [
+    "freight",
+    "contracts",
+    "compliance"
+   ],
+   "official": false
+  },
+  {
+   "title": "FUEL SURCHARGE WHIPLASH",
+   "url": "https://www.freightwaves.com/news/fuel-surcharge-whiplash",
+   "source": "FreightWaves",
+   "date": "2026-12-11T14:00:00.000Z",
+   "topic": "commodities",
+   "categories": [
+    "freight",
+    "energy",
+    "contracts"
+   ],
+   "official": false
+  },
+  {
+   "title": "Lands’ End fulfillment costs rise in thick of WMS rollout",
+   "url": "https://www.supplychaindive.com/news/lands-end-fulfillment-costs-rise-in-thick-of-wms-rollout/876918/",
+   "source": "Supply Chain Dive",
+   "date": "2026-12-11T12:06:00.000Z",
+   "topic": "ai-procurement",
+   "categories": [
+    "freight",
+    "warehousing",
+    "talent"
+   ],
+   "official": false
+  },
+  {
+   "title": "Jeffrey Lee Husband: Final Debarment Order",
+   "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25261/jeffrey-lee-husband-final-debarment-order",
+   "source": "Federal Register · Health and Human Services Department",
+   "date": "2026-12-11T12:00:00.000Z",
+   "topic": "tariffs-trade",
+   "categories": [
+    "tariffs"
+   ],
+   "official": true
+  },
+  {
+   "title": "Foreign-Trade Zone (FTZ) 143, Notification of Proposed Production Activity; Peak Energy Technologies Inc.; (Energy Storage Systems); Sacramento, California",
+   "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25239/foreign-trade-zone-ftz-143-notification-of-proposed-production-activity-peak-energy-technologies-inc",
+   "source": "Federal Register · Commerce Department",
+   "date": "2026-12-11T12:00:00.000Z",
+   "topic": "tariffs-trade",
+   "categories": [
+    "tariffs"
+   ],
+   "official": true
+  },
+  {
+   "title": "Foreign-Trade Zone (FTZ) 22, Notification of Proposed Production Activity; Gotion, Inc.; (Lithium-Ion Batteries); Manteno, Illinois",
+   "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25238/foreign-trade-zone-ftz-22-notification-of-proposed-production-activity-gotion-inc-lithium-ion",
+   "source": "Federal Register · Commerce Department",
+   "date": "2026-12-11T12:00:00.000Z",
+   "topic": "tariffs-trade",
+   "categories": [
+    "tariffs"
+   ],
+   "official": true
+  },
+  {
+   "title": "Fisheries of the Northeastern United States; Omnibus Management Flexibility Amendment to New England Fishery Management Council Fishery Management Plans",
+   "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25192/fisheries-of-the-northeastern-united-states-omnibus-management-flexibility-amendment-to-new-england",
+   "source": "Federal Register · Commerce Department",
+   "date": "2026-12-11T12:00:00.000Z",
+   "topic": "tariffs-trade",
+   "categories": [
+    "tariffs"
+   ],
+   "official": true
+  },
+  {
+   "title": "Foreign-Trade Zone (FTZ) 148, Notification of Proposed Production Activity; NGK Metals Corporation; (Beryllium Copper and Other High-Performance Copper Alloys); Sweetwater, Tennessee",
+   "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25236/foreign-trade-zone-ftz-148-notification-of-proposed-production-activity-ngk-metals-corporation",
+   "source": "Federal Register · Commerce Department",
+   "date": "2026-12-11T12:00:00.000Z",
+   "topic": "tariffs-trade",
+   "categories": [
+    "tariffs",
+    "metals"
+   ],
+   "official": true
+  },
+  {
+   "title": "Certain Electronic Control Units and Products Containing the Same; Notice of Institution of Investigation",
+   "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25180/certain-electronic-control-units-and-products-containing-the-same-notice-of-institution-of",
+   "source": "Federal Register · International Trade Commission",
+   "date": "2026-12-11T12:00:00.000Z",
+   "topic": "tariffs-trade",
+   "categories": [
+    "tariffs",
+    "semis",
+    "deals"
+   ],
+   "official": true
+  },
+  {
+   "title": "Certain Dynamic Random Access Memory (DRAM) Devices and Nand Flash Memory Devices, Products Containing the Same, and Components Thereof; Notice of Institution of Investigation",
+   "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25179/certain-dynamic-random-access-memory-dram-devices-and-nand-flash-memory-devices-products-containing",
+   "source": "Federal Register · International Trade Commission",
+   "date": "2026-12-11T12:00:00.000Z",
+   "topic": "tariffs-trade",
+   "categories": [
+    "tariffs",
+    "semis",
+    "deals"
+   ],
+   "official": true
+  },
+  {
+   "title": "Self-Regulatory Organizations; LCH SA; Notice of Filing and Immediate Effectiveness of Proposed Rule Change Relating to the CDSClear Fee Grid",
+   "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25168/self-regulatory-organizations-lch-sa-notice-of-filing-and-immediate-effectiveness-of-proposed-rule",
+   "source": "Federal Register · Securities and Exchange Commission",
+   "date": "2026-12-11T12:00:00.000Z",
+   "topic": "tariffs-trade",
+   "categories": [
+    "tariffs",
+    "compliance"
+   ],
+   "official": true
+  },
+  {
+   "title": "Certain Steel Nails From the Republic of Korea, Malaysia, the Sultanate of Oman, Taiwan, and the Socialist Republic of Vietnam: Continuation of Antidumping Duty Orders",
+   "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25147/certain-steel-nails-from-the-republic-of-korea-malaysia-the-sultanate-of-oman-taiwan-and-the",
+   "source": "Federal Register · Commerce Department",
+   "date": "2026-12-11T12:00:00.000Z",
+   "topic": "tariffs-trade",
+   "categories": [
+    "tariffs",
+    "metals"
+   ],
+   "official": true
+  },
+  {
+   "title": "Removal of Reporting Requirements",
+   "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25183/removal-of-reporting-requirements",
+   "source": "Federal Register · Equal Employment Opportunity Commission",
+   "date": "2026-12-11T12:00:00.000Z",
+   "topic": "proc-tech",
+   "categories": [
+    "freight",
+    "proc-tech",
+    "public-sector",
+    "compliance",
+    "deals"
+   ],
+   "official": true
+  },
+  {
+   "title": "Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States",
+   "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals",
+   "source": "Federal Register · Labor Department",
+   "date": "2026-12-11T12:00:00.000Z",
+   "topic": "tariffs-trade",
+   "categories": [
+    "freight",
+    "compliance"
+   ],
+   "official": true
+  },
+  {
+   "title": "Axiom and 4C Associates partner to accelerate digital procurement transformation",
+   "url": "https://cpostrategy.media/blog/2026/12/11/axiom-and-4c-associates-partner-to-accelerate-digital-procurement-transformation/",
+   "source": "CPO Strategy",
+   "date": "2026-12-11T09:00:00.000Z",
+   "topic": "proc-tech",
+   "categories": [
+    "spend"
+   ],
+   "official": false
+  },
   {
    "title": "Nuclear verdict for TQL; says it was hit by double-brokering",
    "url": "https://www.freightwaves.com/news/nuclear-verdict-for-tql-says-it-was-hit-by-double-brokering",
@@ -386,364 +724,6 @@
     "tariffs"
    ],
    "official": true
-  },
-  {
-   "title": "Work Participation Rate Calculation Changes: Recalibration of the Caseload Reduction Credit and Prohibition of Small Checks in Work Participation Rate Calculation",
-   "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25055/work-participation-rate-calculation-changes-recalibration-of-the-caseload-reduction-credit-and",
-   "source": "Federal Register · Health and Human Services Department",
-   "date": "2026-12-10T12:00:00.000Z",
-   "topic": "tariffs-trade",
-   "categories": [
-    "tariffs"
-   ],
-   "official": true
-  },
-  {
-   "title": "Submission for OMB Review; 30-Day Comment Request; NIH Electronic Application System for NIH Certificates of Confidentiality (CoC)",
-   "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25054/submission-for-omb-review-30-day-comment-request-nih-electronic-application-system-for-nih",
-   "source": "Federal Register · Health and Human Services Department",
-   "date": "2026-12-10T12:00:00.000Z",
-   "topic": "tariffs-trade",
-   "categories": [
-    "tariffs",
-    "semis"
-   ],
-   "official": true
-  },
-  {
-   "title": "Certain Shopping Carts and Parts Thereof From the People's Republic of China: Initiation of Countervailing Duty Investigation",
-   "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25121/certain-shopping-carts-and-parts-thereof-from-the-peoples-republic-of-china-initiation-of",
-   "source": "Federal Register · Commerce Department",
-   "date": "2026-12-10T12:00:00.000Z",
-   "topic": "tariffs-trade",
-   "categories": [
-    "tariffs",
-    "deals"
-   ],
-   "official": true
-  },
-  {
-   "title": "Certain Shopping Carts and Parts Thereof From the People's Republic of China: Initiation of Less-Than-Fair-Value Investigation",
-   "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25120/certain-shopping-carts-and-parts-thereof-from-the-peoples-republic-of-china-initiation-of",
-   "source": "Federal Register · Commerce Department",
-   "date": "2026-12-10T12:00:00.000Z",
-   "topic": "tariffs-trade",
-   "categories": [
-    "tariffs",
-    "deals"
-   ],
-   "official": true
-  },
-  {
-   "title": "Agency Information Collection Activities; Extension; Protest (CBP Form 19)",
-   "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25060/agency-information-collection-activities-extension-protest-cbp-form-19",
-   "source": "Federal Register · Homeland Security Department",
-   "date": "2026-12-10T12:00:00.000Z",
-   "topic": "tariffs-trade",
-   "categories": [
-    "tariffs",
-    "public-sector"
-   ],
-   "official": true
-  },
-  {
-   "title": "Information Collection; Implementation of Federal Acquisition Supply Chain Security Act (FASCSA) Orders",
-   "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25112/information-collection-implementation-of-federal-acquisition-supply-chain-security-act-fascsa-orders",
-   "source": "Federal Register · Management and Budget Office",
-   "date": "2026-12-10T12:00:00.000Z",
-   "topic": "proc-tech",
-   "categories": [
-    "proc-tech",
-    "public-sector",
-    "compliance",
-    "deals"
-   ],
-   "official": true
-  },
-  {
-   "title": "Information Collection; Small Business Size Rerepresentation",
-   "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25111/information-collection-small-business-size-rerepresentation",
-   "source": "Federal Register · Management and Budget Office",
-   "date": "2026-12-10T12:00:00.000Z",
-   "topic": "proc-tech",
-   "categories": [
-    "proc-tech",
-    "public-sector",
-    "compliance",
-    "deals"
-   ],
-   "official": true
-  },
-  {
-   "title": "Information Collection; Certain Federal Acquisition Regulation Part 22 Labor Requirements",
-   "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25110/information-collection-certain-federal-acquisition-regulation-part-22-labor-requirements",
-   "source": "Federal Register · Management and Budget Office",
-   "date": "2026-12-10T12:00:00.000Z",
-   "topic": "proc-tech",
-   "categories": [
-    "proc-tech",
-    "public-sector",
-    "compliance",
-    "deals"
-   ],
-   "official": true
-  },
-  {
-   "title": "Information Collection; Certain Federal Acquisition Regulation Part 36 Construction Contract Requirements",
-   "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25109/information-collection-certain-federal-acquisition-regulation-part-36-construction-contract",
-   "source": "Federal Register · Management and Budget Office",
-   "date": "2026-12-10T12:00:00.000Z",
-   "topic": "proc-tech",
-   "categories": [
-    "contracts",
-    "proc-tech",
-    "public-sector",
-    "compliance",
-    "deals"
-   ],
-   "official": true
-  },
-  {
-   "title": "Information Collection; Place of Performance",
-   "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25108/information-collection-place-of-performance",
-   "source": "Federal Register · Management and Budget Office",
-   "date": "2026-12-10T12:00:00.000Z",
-   "topic": "proc-tech",
-   "categories": [
-    "proc-tech",
-    "public-sector",
-    "compliance",
-    "deals"
-   ],
-   "official": true
-  },
-  {
-   "title": "Information Collection; Federal Acquisition Regulation Part 3: Improper Business Practices and Personal Conflicts of Interest",
-   "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25107/information-collection-federal-acquisition-regulation-part-3-improper-business-practices-and",
-   "source": "Federal Register · Management and Budget Office",
-   "date": "2026-12-10T12:00:00.000Z",
-   "topic": "proc-tech",
-   "categories": [
-    "proc-tech",
-    "public-sector",
-    "compliance",
-    "deals"
-   ],
-   "official": true
-  },
-  {
-   "title": "Modernizing Department of Defense Profit Policy",
-   "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25087/modernizing-department-of-defense-profit-policy",
-   "source": "Federal Register · Defense Department",
-   "date": "2026-12-10T12:00:00.000Z",
-   "topic": "proc-tech",
-   "categories": [
-    "proc-tech",
-    "public-sector",
-    "compliance",
-    "deals"
-   ],
-   "official": true
-  },
-  {
-   "title": "Negotiation of a Reciprocal Defense Procurement Agreement With the United Kingdom of Great Britain and Northern Ireland",
-   "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25065/negotiation-of-a-reciprocal-defense-procurement-agreement-with-the-united-kingdom-of-great-britain",
-   "source": "Federal Register · Defense Department",
-   "date": "2026-12-10T12:00:00.000Z",
-   "topic": "proc-tech",
-   "categories": [
-    "tariffs",
-    "proc-tech",
-    "public-sector",
-    "compliance",
-    "deals"
-   ],
-   "official": true
-  },
-  {
-   "title": "Broker transparency: FMCSA goals shift from rate disclosure to fraud",
-   "url": "https://www.freightwaves.com/news/broker-transparency-fmcsa-goals-shift-from-rate-disclosure-to-fraud",
-   "source": "FreightWaves",
-   "date": "2026-12-09T23:41:47.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "freight",
-    "supplier-risk",
-    "public-sector",
-    "compliance"
-   ],
-   "official": false
-  },
-  {
-   "title": "Surprise surcharges hit 77% of small international shippers, Ship4wd finds",
-   "url": "https://www.freightwaves.com/news/ship4wd-survey-surprise-shipping-surcharges",
-   "source": "FreightWaves",
-   "date": "2026-12-09T22:37:27.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "freight",
-    "supplier-risk",
-    "contracts"
-   ],
-   "official": false
-  },
-  {
-   "title": "LA-Long Beach port security workers vote Thursday on union contract that averted strike",
-   "url": "https://www.freightwaves.com/news/la-long-beach-port-security-workers-vote-thursday-on-union-contract-that-averted-strike",
-   "source": "FreightWaves",
-   "date": "2026-12-09T21:15:59.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "freight",
-    "supplier-risk",
-    "contracts"
-   ],
-   "official": false
-  },
-  {
-   "title": "Geodis acquires Deret Group’s core logistics business in France",
-   "url": "https://www.freightwaves.com/news/geodis-acquires-deret-groups-core-logistics-business-in-france",
-   "source": "FreightWaves",
-   "date": "2026-12-09T20:04:23.000Z",
-   "topic": "proc-tech",
-   "categories": [
-    "freight",
-    "proc-tech",
-    "deals"
-   ],
-   "official": false
-  },
-  {
-   "title": "Logistics warehouse demand to surge in 2027 on power, automation needs",
-   "url": "https://www.freightwaves.com/news/logistics-warehouse-demand-to-surge-in-2027-on-power-automation-needs",
-   "source": "FreightWaves",
-   "date": "2026-12-09T19:51:22.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "freight",
-    "ai",
-    "warehousing"
-   ],
-   "official": false
-  },
-  {
-   "title": "FMCSA Proposes New Broker Transparency Rules Focused on Cargo Theft and Fraud",
-   "url": "https://www.freightwaves.com/news/fmcsa-proposes-new-broker-transparency-rules-focused-on-cargo-theft-and-fraud",
-   "source": "FreightWaves",
-   "date": "2026-12-09T18:12:56.000Z",
-   "topic": "public-sector",
-   "categories": [
-    "freight",
-    "public-sector"
-   ],
-   "official": false
-  },
-  {
-   "title": "Port of Los Angeles container dwell hits 29.7% at 9+ days as rail backlog builds",
-   "url": "https://www.freightwaves.com/news/port-of-los-angeles-container-dwell-hits-29-7-at-9-days-as-rail-backlog-builds",
-   "source": "FreightWaves",
-   "date": "2026-12-09T18:07:33.000Z",
-   "topic": "tariffs-trade",
-   "categories": [
-    "freight"
-   ],
-   "official": false
-  },
-  {
-   "title": "Transpacific ocean rates could rebound as Lunar New Year nears",
-   "url": "https://www.supplychaindive.com/news/transpacific-ocean-rates-could-rebound-as-lunar-new-year-nears/876708/",
-   "source": "Supply Chain Dive",
-   "date": "2026-12-09T17:19:56.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "freight"
-   ],
-   "official": false
-  },
-  {
-   "title": "Boeing supplier raises $960M, plans engineering platform buildout",
-   "url": "https://www.manufacturingdive.com/news/amca-960m-funding-engineering-platform-supply-chain-tobyhanna-u-s-army/876725/",
-   "source": "Manufacturing Dive",
-   "date": "2026-12-09T17:03:59.000Z",
-   "topic": "proc-tech",
-   "categories": [
-    "sourcing",
-    "proc-tech",
-    "deals"
-   ],
-   "official": false
-  },
-  {
-   "title": "Flatbed operator settles with EEOC over female hiring practices",
-   "url": "https://www.freightwaves.com/news/flatbed-operator-settles-with-eeoc-over-female-hiring-practices",
-   "source": "FreightWaves",
-   "date": "2026-12-09T16:47:52.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "freight"
-   ],
-   "official": false
-  },
-  {
-   "title": "How China’s tightened robot restrictions impact US manufacturing",
-   "url": "https://www.manufacturingdive.com/news/how-chinas-tightened-robot-restrictions-impact-us-manufacturing-humanoids-parts/876807/",
-   "source": "Manufacturing Dive",
-   "date": "2026-12-09T16:18:00.000Z",
-   "topic": "tariffs-trade",
-   "categories": [
-    "tariffs",
-    "freight",
-    "sourcing",
-    "manufacturing"
-   ],
-   "official": false
-  },
-  {
-   "title": "Carriers move planners’ tribal knowledge into AI software",
-   "url": "https://www.freightwaves.com/news/market-express-fraley-schilling-ai-load-planning",
-   "source": "FreightWaves",
-   "date": "2026-12-09T16:09:56.000Z",
-   "topic": "ai-procurement",
-   "categories": [
-    "freight",
-    "ai"
-   ],
-   "official": false
-  },
-  {
-   "title": "Tracking CHIPS and Science Act awards",
-   "url": "https://www.manufacturingdive.com/news/chips-and-science-act-tracker-semiconductor-manufacturing/734039/",
-   "source": "Manufacturing Dive",
-   "date": "2026-12-09T16:03:03.000Z",
-   "topic": "proc-tech",
-   "categories": [
-    "semis",
-    "manufacturing"
-   ],
-   "official": false
-  },
-  {
-   "title": "Korean Air takes smorgasbord approach to freighter fleet",
-   "url": "https://www.freightwaves.com/news/korean-air-takes-smorgasbord-approach-to-freighter-fleet",
-   "source": "FreightWaves",
-   "date": "2026-12-09T15:57:28.000Z",
-   "topic": "supplier-risk",
-   "categories": [
-    "freight"
-   ],
-   "official": false
-  },
-  {
-   "title": "Judge lets shipper pursue Trinity Logistics over $178K copper theft",
-   "url": "https://www.freightwaves.com/news/judge-lets-shipper-pursue-trinity-logistics-over-178k-copper-theft",
-   "source": "FreightWaves",
-   "date": "2026-12-09T15:05:30.000Z",
-   "topic": "commodities",
-   "categories": [
-    "freight",
-    "metals"
-   ],
-   "official": false
   }
  ]
 }
